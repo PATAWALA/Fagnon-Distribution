@@ -3,7 +3,8 @@ import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { categories, nav, site, whatsappLink } from "@/lib/site";
 
-export function SiteFooter() {
+export async function SiteFooter() {
+  "use cache";
   return (
     <footer className="mt-24 bg-ink text-white">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr_1.2fr] lg:px-8">
