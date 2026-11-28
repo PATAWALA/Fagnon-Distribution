@@ -9,16 +9,16 @@ export const metadata: Metadata = {
 };
 
 const points = [
-  { icon: Clock, title: "Moins de deux minutes", text: "Trois courtes étapes pour décrire votre besoin." },
-  { icon: MessageCircle, title: "Réponse sur WhatsApp", text: "Nous revenons vers vous par message ou par appel." },
-  { icon: ShieldCheck, title: "Sans engagement", text: "Vous comparez, vous décidez ensuite." },
+  { icon: Clock, title: "Trois étapes courtes", text: "Votre besoin, les détails, puis vos coordonnées." },
+  { icon: MessageCircle, title: "Envoi par WhatsApp", text: "À la fin, la demande s'ouvre dans WhatsApp, prête à être envoyée. Nous répondons par message ou par appel." },
+  { icon: ShieldCheck, title: "Sans engagement", text: "Le devis ne vous engage à rien." },
 ];
 
 export default function DevisPage() {
   return (
     <>
       <PageHero eyebrow="Devis" title="Parlez-nous de votre projet">
-        Quelques informations suffisent pour que nous puissions vous proposer une solution adaptée.
+        Indiquez les produits, les quantités et le délai. Nous vous répondons avec un chiffrage.
       </PageHero>
       <section className="mx-auto mt-12 grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1fr_1.2fr] lg:gap-16 lg:px-8">
         <ul className="space-y-6 lg:pt-4">

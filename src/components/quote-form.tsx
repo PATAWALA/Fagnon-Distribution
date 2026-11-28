@@ -110,14 +110,15 @@ export function QuoteForm() {
     <MultiStepForm
       steps={steps}
       title="Demander un devis"
-      description="Trois étapes, moins de deux minutes. Réponse par WhatsApp."
+      description="Trois étapes. La demande est ensuite envoyée par WhatsApp."
       submitLabel="Envoyer ma demande"
-      successTitle="Demande prête"
+      successTitle="Demande prête à envoyer"
       renderSuccess={(values) => (
         <div className="flex flex-col items-center gap-4 text-center">
-          <h3 className="text-xl font-bold tracking-tight">Merci {values.nom?.split(" ")[0]}, c'est noté.</h3>
+          <h3 className="text-xl font-bold tracking-tight">Merci {values.nom?.split(" ")[0]}.</h3>
           <p className="max-w-sm text-sm leading-6 text-muted-foreground">
-            Pour une réponse plus rapide, envoyez directement votre demande sur WhatsApp.
+            Votre demande n'est pas encore envoyée. Ouvrez WhatsApp ci-dessous : le message est déjà rédigé, il ne reste
+            qu'à l'envoyer.
           </p>
           <a
             href={whatsappLink(summary(values))}

@@ -13,20 +13,20 @@ export const metadata: Metadata = {
 };
 
 const services = [
-  "Négocier les meilleurs prix",
-  "Vérifier la qualité des produits",
-  "Mise en relation directe avec des fournisseurs fiables",
-  "Regrouper vos colis et constituer un pack avant l'expédition",
-  "Services de groupage pour certaines petites quantités",
-  "Suivi de la logistique jusqu'à la livraison chez vous",
+  "Négociation des prix avec les fournisseurs",
+  "Vérification des produits avant l'expédition",
+  "Mise en relation directe avec des fournisseurs",
+  "Regroupement de vos colis en un seul envoi",
+  "Groupage pour certaines petites quantités",
+  "Suivi de la logistique jusqu'à la livraison",
 ];
 
 export default function SourcingPage() {
   return (
     <>
       <PageHero eyebrow="Sourcing Chine" title="Votre agent sur place, en Chine">
-        Vous achetez déjà sur des sites chinois ? Nous sommes sur place pour sécuriser vos achats : nous vérifions la
-        qualité avant de vous envoyer la marchandise en Afrique.
+        Vous achetez déjà sur des sites chinois ? Nous sommes sur place : nous vérifions la marchandise avant de
+        l'envoyer en Afrique.
       </PageHero>
 
       <section className="mx-auto mt-12 grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
@@ -43,7 +43,7 @@ export default function SourcingPage() {
         </Reveal>
         <Reveal delay={0.08}>
           <div className="rounded-[2rem] border border-border bg-card p-7 sm:p-10">
-            <h2 className="text-2xl font-extrabold tracking-tight">Ce que nous faisons pour vous</h2>
+            <h2 className="text-2xl font-extrabold tracking-tight">Nos prestations</h2>
             <ul className="mt-6 space-y-4">
               {services.map((s) => (
                 <li key={s} className="flex gap-3 text-sm leading-6">
@@ -81,7 +81,7 @@ export default function SourcingPage() {
             href="/devis"
             className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Lancer ma demande <ArrowRight className="size-4" aria-hidden="true" />
+            Demander un devis <ArrowRight className="size-4" aria-hidden="true" />
           </Link>
         </div>
       </section>

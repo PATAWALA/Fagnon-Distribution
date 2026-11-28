@@ -29,22 +29,23 @@ export default function AProposPage() {
         <Reveal delay={0.08}>
           <div className="space-y-5 text-base leading-7 text-muted-foreground">
             <p className="text-xl font-bold leading-snug text-foreground sm:text-2xl">
-              Fagnon Distribution accompagne les professionnels du BTP et les particuliers dans l'import de leurs
-              matériaux de finition.
+              Fagnon Distribution importe des matériaux de finition de Chine pour les professionnels du BTP et les
+              particuliers au Bénin.
             </p>
             <p>
-              Portes, carrelage, sanitaires, décoration : nous sourçons en Chine auprès de fournisseurs fiables,
-              vérifions la qualité et suivons la logistique jusqu'à la livraison.
+              Nous travaillons sur quatre familles de produits : portes, carrelage, sanitaires et décoration. Nous
+              trouvons les fournisseurs en Chine, contrôlons la marchandise sur place et suivons la logistique jusqu'à
+              la livraison.
             </p>
             <p>
-              Notre rôle est simple : vous éviter les mauvaises surprises d'un achat à distance et vous faire gagner du
-              temps sur vos chantiers.
+              Acheter à distance comporte des risques : produit non conforme, colis incomplet, délais flous. Notre rôle
+              est de les réduire en étant présents des deux côtés, au Bénin et en Chine.
             </p>
             <Link
               href="/contact"
               className="inline-flex rounded-full bg-ink px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-ink/90"
             >
-              Échanger avec nous
+              Nous contacter
             </Link>
           </div>
         </Reveal>

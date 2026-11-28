@@ -22,14 +22,14 @@ export async function SiteFooter() {
               <p className="text-sm text-white/60">{site.tagline}</p>
             </div>
           </div>
-          <p className="mt-5 max-w-sm text-sm leading-6 text-white/65">
-            Matériaux de finition importés de Chine : portes, carrelage, sanitaires et décoration, avec sourcing et
-            suivi logistique jusqu'au Bénin.
+          <p className="mt-5 max-w-sm text-sm leading-6 text-white/70">
+            Import de matériaux de finition depuis la Chine : portes, carrelage, sanitaires et décoration. Sourcing,
+            contrôle et suivi logistique jusqu'au Bénin.
           </p>
         </div>
 
         <div>
-          <p className="text-sm font-bold uppercase tracking-wider text-white/50">Navigation</p>
+          <p className="text-sm font-bold uppercase tracking-wider text-white/60">Navigation</p>
           <ul className="mt-4 space-y-2.5 text-sm">
             {nav.map((item) => (
               <li key={item.href}>
@@ -98,7 +98,7 @@ export async function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="mx-auto max-w-7xl px-4 py-6 text-xs text-white/45 sm:px-6 lg:px-8">
+        <p className="mx-auto max-w-7xl px-4 py-6 text-xs text-white/60 sm:px-6 lg:px-8">
           © {new Date().getFullYear()} Fagnon Distribution. Tous droits réservés.
         </p>
       </div>

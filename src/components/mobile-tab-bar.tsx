@@ -20,7 +20,7 @@ export function MobileTabBar() {
   return (
     <nav
       aria-label="Navigation mobile"
-      className="fixed inset-x-0 bottom-0 z-50 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:hidden"
+      className="fixed inset-x-0 bottom-0 z-50 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] lg:hidden"
     >
       <ul className="mx-auto flex max-w-md items-center justify-between rounded-[1.75rem] border border-border bg-card/95 p-1.5 shadow-[0_8px_30px_rgb(0_0_0/0.12)] backdrop-blur-xl">
         {tabs.map(({ href, label, icon: Icon }) => {

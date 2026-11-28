@@ -43,7 +43,7 @@ export default function ContactPage() {
   return (
     <>
       <PageHero eyebrow="Contact" title="Une question, un projet ?">
-        Le plus rapide : WhatsApp. Nous sommes joignables au Bénin et en Chine.
+        Le moyen le plus rapide est WhatsApp. Nous avons un contact au Bénin et un contact en Chine.
       </PageHero>
       <section className="mx-auto mt-12 grid max-w-7xl gap-4 px-4 sm:grid-cols-2 sm:px-6 lg:px-8">
         {cards.map(({ icon: Icon, title, value, href, cta }) => (

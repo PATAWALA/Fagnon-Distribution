@@ -17,13 +17,17 @@ const gallery = [
   { src: "/images/hotel-piscine.jpg", alt: "Hôtel avec piscine", label: "Hôtels et résidences", wide: true },
   { src: "/images/cuisine-bois.jpg", alt: "Cuisine en bois et marbre", label: "Cuisines", wide: false },
   { src: "/images/salon-beige.jpg", alt: "Salon aux tons beiges", label: "Décoration d'intérieur", wide: false },
+  { src: "/images/deco-bleu.jpg", alt: "Salon aux murs bleus avec luminaire et miroir rond", label: "Luminaires et miroirs", wide: false },
+  { src: "/images/maison-bois.jpg", alt: "Maison contemporaine avec bardage en bois et grande porte vitrée", label: "Portes et menuiseries", wide: true },
+  { src: "/images/sanitaires.jpg", alt: "Salle d'eau avec lavabo sur colonne et WC", label: "Sanitaires", wide: false },
 ];
 
 export default function RealisationsPage() {
   return (
     <>
       <PageHero eyebrow="Projets" title="Les univers que nous équipons">
-        Voici les types de chantiers pour lesquels nous fournissons des matériaux de finition. Images d'illustration.
+        Les types de chantiers pour lesquels nous fournissons des matériaux de finition. Les images sont des photos
+        d'illustration, pas des réalisations livrées par Fagnon.
       </PageHero>
 
       <section className="mx-auto mt-12 grid max-w-7xl gap-4 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3 lg:px-8">
@@ -47,13 +51,13 @@ export default function RealisationsPage() {
       <section className="mx-auto mt-16 max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-start justify-between gap-6 rounded-[2rem] bg-muted p-8 sm:flex-row sm:items-center sm:p-12">
           <h2 className="max-w-lg text-2xl font-extrabold tracking-tight sm:text-3xl">
-            Vous avez un projet similaire ? Présentez-le nous.
+            Un projet similaire ? Décrivez-le nous.
           </h2>
           <Link
             href="/devis"
             className="inline-flex shrink-0 items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Soumettre mon projet <ArrowRight className="size-4" aria-hidden="true" />
+            Demander un devis <ArrowRight className="size-4" aria-hidden="true" />
           </Link>
         </div>
       </section>

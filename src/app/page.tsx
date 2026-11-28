@@ -2,14 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Boxes, ClipboardCheck, Truck } from "lucide-react";
 import { Reveal } from "@/components/reveal";
-import { DoorArt } from "@/components/door-art";
 import { categories, projectTypes, sourcingSteps, whatsappLink } from "@/lib/site";
 
 const pillars = [
-  { icon: BadgeCheck, title: "Fournisseurs fiables", text: "Mise en relation directe avec des fabricants vérifiés en Chine." },
-  { icon: ClipboardCheck, title: "Qualité contrôlée", text: "Vérification des produits sur place avant l'expédition." },
-  { icon: Boxes, title: "Colis regroupés", text: "Packs constitués et groupage pour les petites quantités." },
-  { icon: Truck, title: "Suivi jusqu'au Bénin", text: "Logistique suivie de bout en bout jusqu'à votre livraison." },
+  { icon: BadgeCheck, title: "Contact direct avec les fournisseurs", text: "Nous vous mettons en relation avec des fabricants et négocions les prix pour vous." },
+  { icon: ClipboardCheck, title: "Contrôle avant expédition", text: "La marchandise est vérifiée sur place, en Chine, avant de partir." },
+  { icon: Boxes, title: "Colis regroupés", text: "Vos achats sont réunis en un seul envoi. Groupage possible pour les petites quantités." },
+  { icon: Truck, title: "Suivi jusqu'au Bénin", text: "Nous suivons l'acheminement jusqu'à l'arrivée de la marchandise." },
 ];
 
 export default function HomePage() {
@@ -26,17 +25,17 @@ export default function HomePage() {
             sizes="(min-width: 1280px) 1280px, 100vw"
             className="-z-10 object-cover opacity-70"
           />
-          <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/70 to-transparent" />
+          <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/80 to-ink/40 lg:via-ink/70 lg:to-transparent" />
           <div className="max-w-2xl px-6 py-16 sm:px-12 sm:py-24 lg:py-32">
             <p className="inline-flex rounded-full bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-white backdrop-blur">
               Chine <span className="mx-2 text-primary">→</span> Bénin
             </p>
             <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Les matériaux de finition de vos projets BTP, importés sans souci.
+              Matériaux de finition importés de Chine pour vos chantiers au Bénin.
             </h1>
-            <p className="mt-6 max-w-xl text-base leading-7 text-white/80 sm:text-lg">
-              Portes, carrelage, sanitaires et décoration depuis la Chine. Nous sourçons, contrôlons la qualité et
-              livrons jusqu'à votre chantier.
+            <p className="mt-6 max-w-xl text-base leading-7 text-white/85 sm:text-lg">
+              Portes, carrelage, sanitaires et décoration. Nous trouvons les fournisseurs, contrôlons la marchandise en
+              Chine et suivons l'acheminement jusqu'à votre chantier.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
@@ -62,9 +61,9 @@ export default function HomePage() {
         <Reveal>
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-primary">Notre activité</p>
+              <p className="text-xs font-bold uppercase tracking-wider text-primary">Notre gamme</p>
               <h2 className="mt-3 max-w-xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-                Quatre familles pour finir vos chantiers
+                Portes, carrelage, sanitaires et décoration
               </h2>
             </div>
             <Link href="/produits" className="inline-flex items-center gap-2 text-sm font-bold text-ink hover:text-primary">
@@ -80,17 +79,13 @@ export default function HomePage() {
                 href={`/produits#${c.slug}`}
                 className="group relative flex h-full overflow-hidden rounded-[1.75rem] border border-border bg-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               >
-                {c.image ? (
-                  <Image
-                    src={c.image}
-                    alt=""
-                    fill
-                    sizes="(min-width: 1024px) 33vw, 100vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                ) : (
-                  <DoorArt className="absolute inset-0" />
-                )}
+                <Image
+                  src={c.image}
+                  alt=""
+                  fill
+                  sizes="(min-width: 1024px) 33vw, 100vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/10 to-transparent" />
                 <div className="relative mt-auto p-5 text-white">
                   <h3 className="text-xl font-extrabold">{c.name}</h3>
@@ -107,8 +102,12 @@ export default function HomePage() {
         <Reveal>
           <p className="text-xs font-bold uppercase tracking-wider text-primary">Pourquoi Fagnon</p>
           <h2 className="mt-3 max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Vous achetez déjà sur les sites chinois ? Nous sécurisons vos achats.
+            Acheter en Chine sans être sur place
           </h2>
+          <p className="mt-4 max-w-2xl leading-7 text-muted-foreground">
+            Beaucoup de nos clients commandent déjà sur des sites chinois. Nous intervenons sur place pour vérifier ce
+            que vous achetez avant l'envoi.
+          </p>
         </Reveal>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {pillars.map(({ icon: Icon, title, text }, i) => (
@@ -122,6 +121,61 @@ export default function HomePage() {
               </div>
             </Reveal>
           ))}
+        </div>
+      </section>
+
+      {/* Sanitaires */}
+      <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8 lg:pt-28">
+        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
+          <Reveal>
+            <div className="grid grid-cols-2 gap-4">
+              <div className="relative aspect-[3/4] overflow-hidden rounded-[1.75rem]">
+                <Image
+                  src="/images/sanitaires.jpg"
+                  alt="Salle d'eau avec lavabo sur colonne, WC et carrelage damier"
+                  fill
+                  sizes="(min-width: 1024px) 28vw, 45vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="relative mt-10 aspect-[3/4] overflow-hidden rounded-[1.75rem]">
+                <Image
+                  src="/images/carrelage-metro.jpg"
+                  alt="Faïence blanche, robinet chromé et évier"
+                  fill
+                  sizes="(min-width: 1024px) 28vw, 45vw"
+                  className="object-cover"
+                />
+              </div>
+            </div>
+          </Reveal>
+          <Reveal delay={0.08}>
+            <p className="text-xs font-bold uppercase tracking-wider text-primary">Sanitaires</p>
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">
+              Équipements de salle de bain et sanitaires
+            </h2>
+            <p className="mt-4 leading-7 text-muted-foreground">
+              Lavabos, vasques, WC, baignoires, douches et robinetterie, pour une salle de bain de logement comme pour
+              les sanitaires d'un hôtel ou d'un immeuble de bureaux. Le carrelage et les sanitaires d'un même chantier
+              peuvent être commandés et expédiés ensemble.
+            </p>
+            <ul className="mt-6 grid gap-2.5 text-sm font-semibold sm:grid-cols-2">
+              {categories
+                .find((c) => c.slug === "sanitaires")
+                ?.items.map((it) => (
+                  <li key={it} className="flex items-center gap-2.5">
+                    <span className="size-1.5 rounded-full bg-primary" aria-hidden="true" />
+                    {it}
+                  </li>
+                ))}
+            </ul>
+            <Link
+              href="/produits#sanitaires"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-ink/90"
+            >
+              Voir les sanitaires <ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
+          </Reveal>
         </div>
       </section>
 
@@ -164,7 +218,7 @@ export default function HomePage() {
         <Reveal>
           <p className="text-xs font-bold uppercase tracking-wider text-primary">Pour quels projets</p>
           <h2 className="mt-3 max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Résidences, hôtels, salles de bain, cuisines
+            Résidences, hôtels, salles de bain et cuisines
           </h2>
         </Reveal>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -195,10 +249,10 @@ export default function HomePage() {
         <Reveal>
           <div className="rounded-[2rem] bg-primary px-6 py-14 text-center text-primary-foreground sm:px-12 lg:py-20">
             <h2 className="mx-auto max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-              Un projet en cours ? Parlons-en dès aujourd'hui.
+              Vous avez un chantier à équiper ?
             </h2>
-            <p className="mx-auto mt-4 max-w-xl text-white/85">
-              Décrivez votre besoin, nous revenons vers vous avec une proposition claire.
+            <p className="mx-auto mt-4 max-w-xl text-white/90">
+              Indiquez les produits, les quantités et le délai. Nous vous répondons avec un chiffrage.
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <Link

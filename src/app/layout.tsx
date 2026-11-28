@@ -5,7 +5,6 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { MobileTabBar } from "@/components/mobile-tab-bar";
 import { WhatsAppButton } from "@/components/whatsapp-button";
-import { EmailPopup } from "@/components/email-popup";
 import { site } from "@/lib/site";
 
 const manrope = Manrope({
@@ -38,7 +37,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="fr" className={`${manrope.variable} h-full`}>
-      <body className="flex min-h-full flex-col pb-20 md:pb-0">
+      <body className="flex min-h-full flex-col pb-20 lg:pb-0">
         <a
           href="#contenu"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-white"
@@ -52,7 +51,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteFooter />
         <WhatsAppButton />
         <MobileTabBar />
-        <EmailPopup />
       </body>
     </html>
   );

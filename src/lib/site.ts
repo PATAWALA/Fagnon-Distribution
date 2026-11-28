@@ -2,7 +2,7 @@ export const site = {
   name: "Fagnon Distribution",
   tagline: "Partenaire de vos projets BTP",
   description:
-    "Matériaux de finition importés de Chine vers le Bénin : portes, carrelage, sanitaires et décoration. Sourcing, contrôle qualité et logistique jusqu'à votre chantier.",
+    "Import de matériaux de finition depuis la Chine vers le Bénin : portes, carrelage, sanitaires et décoration. Sourcing, contrôle qualité et suivi logistique jusqu'au chantier.",
   email: "fagnondistribution@gmail.com",
   phones: {
     benin: { label: "+229 97 75 53 85", tel: "+22997755385", wa: "22997755385" },
@@ -29,7 +29,7 @@ export type Category = {
   name: string;
   short: string;
   description: string;
-  image: string | null;
+  image: string;
   items: string[];
 };
 
@@ -39,8 +39,8 @@ export const categories: Category[] = [
     name: "Portes",
     short: "Intérieures, d'entrée, sécurisées",
     description:
-      "Portes d'intérieur, portes d'entrée et portes de chambre pour logements, hôtels et bureaux. Finitions bois, laquées ou métal.",
-    image: null,
+      "Portes d'intérieur, d'entrée et de chambre pour logements, hôtels et bureaux, en finition bois, laquée ou métallique.",
+    image: "/images/maison-bois.jpg",
     items: ["Portes d'intérieur", "Portes d'entrée", "Portes de chambre d'hôtel", "Portes sécurisées"],
   },
   {
@@ -48,16 +48,16 @@ export const categories: Category[] = [
     name: "Carrelage",
     short: "Sols et murs, grands formats",
     description:
-      "Carrelage de sol et de mur en grands formats, effet pierre, marbre ou béton, pour tous types de chantiers.",
+      "Carrelage de sol et de mur en grands formats, en finitions effet marbre, pierre ou béton.",
     image: "/images/carrelage-noir.jpg",
     items: ["Grands formats", "Effet marbre", "Effet pierre et béton", "Faïence murale"],
   },
   {
     slug: "sanitaires",
     name: "Sanitaires",
-    short: "Salle de bain complète",
+    short: "Lavabos, WC, douches, robinetterie",
     description:
-      "Lavabos, WC, baignoires, douches et robinetterie pour équiper salles de bain et sanitaires collectifs.",
+      "Lavabos, vasques, WC, baignoires, douches et robinetterie, pour les salles de bain de logements comme pour les sanitaires collectifs d'hôtels et de bureaux.",
     image: "/images/sanitaires.jpg",
     items: ["Lavabos et vasques", "WC", "Baignoires et douches", "Robinetterie"],
   },
@@ -66,7 +66,7 @@ export const categories: Category[] = [
     name: "Décoration",
     short: "Luminaires, miroirs, accessoires",
     description:
-      "Luminaires, miroirs, éléments décoratifs et accessoires d'ameublement pour donner du caractère à vos intérieurs.",
+      "Luminaires, miroirs, éléments décoratifs et accessoires d'ameublement pour finir les intérieurs.",
     image: "/images/deco-salon.jpg",
     items: ["Luminaires", "Miroirs", "Accessoires déco", "Ameublement"],
   },
@@ -82,22 +82,22 @@ export const projectTypes = [
 export const sourcingSteps = [
   {
     title: "Vous décrivez votre besoin",
-    text: "Produits, quantités, budget, délai. Un message WhatsApp ou le formulaire suffit.",
+    text: "Produits, quantités, budget et délai. Un message WhatsApp ou le formulaire de devis suffit.",
   },
   {
     title: "Nous trouvons et négocions",
-    text: "Mise en relation directe avec des fournisseurs fiables et négociation des meilleurs prix.",
+    text: "Mise en relation directe avec des fournisseurs et négociation des prix.",
   },
   {
-    title: "Nous vérifions la qualité",
-    text: "Contrôle des produits en Chine avant l'expédition, sur place.",
+    title: "Nous contrôlons la marchandise",
+    text: "Vérification des produits sur place, en Chine, avant l'expédition.",
   },
   {
     title: "Nous regroupons et expédions",
-    text: "Regroupement de vos colis, constitution d'un pack, groupage possible pour certaines petites quantités.",
+    text: "Regroupement de vos colis en un seul envoi. Groupage possible pour certaines petites quantités.",
   },
   {
     title: "Nous suivons jusqu'à la livraison",
-    text: "Suivi logistique jusqu'à votre arrivée au Bénin.",
+    text: "Suivi logistique jusqu'à l'arrivée de la marchandise au Bénin.",
   },
 ];
