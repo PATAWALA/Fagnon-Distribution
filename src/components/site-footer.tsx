@@ -29,7 +29,7 @@ export async function SiteFooter() {
         </div>
 
         <div>
-          <p className="text-base font-bold uppercase tracking-wider text-white/60">Navigation</p>
+          <p className="text-[13px] font-bold uppercase tracking-wider text-white/60">Navigation</p>
           <ul className="mt-4 space-y-3 text-base">
             {nav.map((item) => (
               <li key={item.href}>
@@ -42,7 +42,7 @@ export async function SiteFooter() {
         </div>
 
         <div>
-          <p className="text-base font-bold uppercase tracking-wider text-white/50">Produits</p>
+          <p className="text-[13px] font-bold uppercase tracking-wider text-white/50">Produits</p>
           <ul className="mt-4 space-y-3 text-base">
             {categories.map((c) => (
               <li key={c.slug}>
@@ -60,7 +60,7 @@ export async function SiteFooter() {
         </div>
 
         <div>
-          <p className="text-base font-bold uppercase tracking-wider text-white/50">Contact</p>
+          <p className="text-[13px] font-bold uppercase tracking-wider text-white/50">Contact</p>
           <ul className="mt-4 space-y-3 text-base text-white/80">
             <li className="flex items-start gap-3">
               <Phone className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
@@ -91,7 +91,7 @@ export async function SiteFooter() {
             href={whatsappLink("Bonjour Fagnon Distribution, j'ai un projet.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex rounded-full bg-white px-5 py-2.5 text-base font-bold text-ink transition-colors hover:bg-white/90"
+            className="mt-6 inline-flex rounded-full bg-white px-5 py-2.5 text-[15px] font-bold text-ink transition-colors hover:bg-white/90"
           >
             Écrire sur WhatsApp
           </a>

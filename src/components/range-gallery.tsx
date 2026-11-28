@@ -36,7 +36,7 @@ export function RangeGallery({ categories }: { categories: Category[] }) {
               <div className="relative mt-auto p-6 text-white">
                 <h3 className="text-2xl font-extrabold">{c.name}</h3>
                 <p className="mt-1.5 text-base leading-7 text-white/85">{c.short}</p>
-                <span className="mt-4 inline-flex items-center gap-2 text-base font-bold">
+                <span className="mt-4 inline-flex items-center gap-2 text-[15px] font-bold">
                   Découvrir <ArrowRight className="size-4" aria-hidden="true" />
                 </span>
               </div>
@@ -98,23 +98,23 @@ export function RangeGallery({ categories }: { categories: Category[] }) {
                 {/* Contenu quand le panneau est ouvert */}
                 <div
                   className={cn(
-                    "absolute inset-x-0 bottom-0 p-9 text-white transition-all duration-500",
+                    "absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500",
                     open ? "translate-y-0 opacity-100 delay-150" : "pointer-events-none translate-y-4 opacity-0",
                   )}
                 >
-                  <h3 className="text-4xl font-extrabold tracking-tight">{c.name}</h3>
-                  <p className="mt-3 max-w-xl text-lg leading-8 text-white/90">{c.description}</p>
+                  <h3 className="text-3xl font-extrabold tracking-tight">{c.name}</h3>
+                  <p className="mt-3 max-w-xl text-base leading-7 text-white/90">{c.description}</p>
                   <ul className="mt-5 flex flex-wrap gap-2">
                     {c.items.map((it) => (
                       <li
                         key={it}
-                        className="rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-base font-semibold backdrop-blur"
+                        className="rounded-full border border-white/25 bg-white/10 px-3.5 py-1 text-sm font-semibold backdrop-blur"
                       >
                         {it}
                       </li>
                     ))}
                   </ul>
-                  <span className="mt-6 inline-flex items-center gap-2 text-base font-bold">
+                  <span className="mt-6 inline-flex items-center gap-2 text-[15px] font-bold">
                     Voir {c.name.toLowerCase()} <ArrowRight className="size-4" aria-hidden="true" />
                   </span>
                 </div>

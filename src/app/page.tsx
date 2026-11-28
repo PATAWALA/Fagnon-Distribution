@@ -29,7 +29,7 @@ export default function HomePage() {
           />
           <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/80 to-ink/40 lg:via-ink/70 lg:to-transparent" />
           <div className="max-w-2xl px-6 py-16 sm:px-12 sm:py-24 lg:py-32">
-            <p className="inline-flex rounded-full bg-white/10 px-4 py-1.5 text-base font-bold uppercase tracking-wider text-white backdrop-blur">
+            <p className="inline-flex rounded-full bg-white/10 px-4 py-1.5 text-[13px] font-bold uppercase tracking-wider text-white backdrop-blur">
               Chine <span className="mx-2 text-primary">→</span> Afrique
             </p>
             <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -42,14 +42,14 @@ export default function HomePage() {
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
                 href="/devis"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-7 py-3.5 text-base font-bold text-primary-foreground shadow-lg transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-7 py-3.5 text-[15px] font-bold text-primary-foreground shadow-lg transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
               >
                 Demander un devis
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
               <Link
                 href="/produits"
-                className="inline-flex items-center justify-center rounded-full border border-white/30 px-7 py-3.5 text-base font-bold text-white transition-colors hover:bg-white/10"
+                className="inline-flex items-center justify-center rounded-full border border-white/30 px-7 py-3.5 text-[15px] font-bold text-white transition-colors hover:bg-white/10"
               >
                 Voir les produits
               </Link>
@@ -63,16 +63,12 @@ export default function HomePage() {
         <Reveal>
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="text-base font-bold uppercase tracking-wider text-primary">Notre gamme</p>
+              <p className="text-[13px] font-bold uppercase tracking-wider text-primary">Notre gamme</p>
               <h2 className="mt-3 max-w-xl text-3xl font-extrabold tracking-tight sm:text-4xl">
                 Portes, carrelage, sanitaires et décoration
               </h2>
-              <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">
-                De la porte d'entrée à la robinetterie : lavabos, WC, douches, grands formats de carrelage et
-                luminaires, pour finir un chantier complet.
-              </p>
             </div>
-            <Link href="/produits" className="inline-flex items-center gap-2 text-base font-bold text-ink hover:text-primary">
+            <Link href="/produits" className="inline-flex items-center gap-2 text-[15px] font-bold text-ink hover:text-primary">
               Tout le catalogue <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </div>
@@ -88,14 +84,10 @@ export default function HomePage() {
       {/* Piliers */}
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8 lg:pt-28">
         <Reveal>
-          <p className="text-base font-bold uppercase tracking-wider text-primary">Pourquoi Fagnon</p>
+          <p className="text-[13px] font-bold uppercase tracking-wider text-primary">Pourquoi Fagnon</p>
           <h2 className="mt-3 max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">
             Acheter en Chine sans être sur place
           </h2>
-          <p className="mt-4 max-w-2xl leading-7 text-muted-foreground">
-            Beaucoup de nos clients commandent déjà sur des sites chinois. Nous intervenons sur place pour vérifier ce
-            que vous achetez avant l'envoi.
-          </p>
         </Reveal>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {pillars.map(({ icon: Icon, title, text }, i) => (
@@ -116,13 +108,13 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8 lg:pt-28">
         <div className="grid gap-12 rounded-[2rem] bg-muted p-6 sm:p-10 lg:grid-cols-[1fr_1.2fr] lg:gap-16 lg:p-14">
           <Reveal>
-            <p className="text-base font-bold uppercase tracking-wider text-primary">Comment ça marche</p>
+            <p className="text-[13px] font-bold uppercase tracking-wider text-primary">Comment ça marche</p>
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">
               De votre besoin à la livraison, en cinq étapes
             </h2>
             <Link
               href="/sourcing"
-              className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-base font-bold text-white transition-colors hover:bg-ink/90"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-[15px] font-bold text-white transition-colors hover:bg-ink/90"
             >
               Découvrir le sourcing <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
@@ -149,7 +141,7 @@ export default function HomePage() {
       {/* Projets */}
       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8 lg:pt-28">
         <Reveal>
-          <p className="text-base font-bold uppercase tracking-wider text-primary">Pour quels projets</p>
+          <p className="text-[13px] font-bold uppercase tracking-wider text-primary">Pour quels projets</p>
           <h2 className="mt-3 max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">
             Résidences, hôtels, salles de bain et cuisines
           </h2>

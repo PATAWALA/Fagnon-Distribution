@@ -57,10 +57,10 @@ export default function ContactPage() {
               <Icon className="size-6" aria-hidden="true" />
             </span>
             <span className="min-w-0 flex-1">
-              <span className="block text-base font-semibold text-muted-foreground">{title}</span>
+              <span className="block text-[15px] font-semibold text-muted-foreground">{title}</span>
               <span className="block break-all text-lg font-extrabold">{value}</span>
             </span>
-            <span className="text-base font-bold text-primary">{cta}</span>
+            <span className="text-[15px] font-bold text-primary">{cta}</span>
           </a>
         ))}
       </section>

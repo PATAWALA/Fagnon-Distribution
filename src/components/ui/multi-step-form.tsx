@@ -64,7 +64,7 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const fieldShell =
   "w-full rounded-xl border bg-background px-4 py-3 text-sm text-foreground outline-none transition-[border-color,box-shadow] placeholder:text-muted-foreground/70 focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-ring/25";
 
-const labelClass = "flex items-center gap-1 text-base font-semibold text-foreground";
+const labelClass = "flex items-center gap-1 text-[15px] font-semibold text-foreground";
 
 export function MultiStepForm({
   steps,
@@ -204,7 +204,7 @@ export function MultiStepForm({
         <button
           type="button"
           onClick={reset}
-          className="mx-auto inline-flex items-center gap-2 rounded-full border bg-background px-5 py-2.5 text-base font-semibold transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="mx-auto inline-flex items-center gap-2 rounded-full border bg-background px-5 py-2.5 text-[15px] font-semibold transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <RotateCcw className="size-4" aria-hidden="true" />
           Nouvelle demande
@@ -321,7 +321,7 @@ export function MultiStepForm({
             className="flex flex-col gap-4"
           >
             <div className="flex flex-col gap-1">
-              <h4 className="text-base font-bold tracking-tight">{step.title}</h4>
+              <h4 className="text-[15px] font-bold tracking-tight">{step.title}</h4>
               {step.description ? (
                 <p className="text-sm leading-5 text-muted-foreground">{step.description}</p>
               ) : null}
@@ -490,14 +490,14 @@ export function MultiStepForm({
           type="button"
           onClick={() => goTo(index - 1)}
           disabled={index === 0}
-          className="inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-base font-semibold text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-40"
+          className="inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-[15px] font-semibold text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-40"
         >
           <ArrowLeft className="size-4" aria-hidden="true" />
           {backLabel}
         </button>
         <button
           type="submit"
-          className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-base font-bold text-primary-foreground shadow-sm transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+          className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-[15px] font-bold text-primary-foreground shadow-sm transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
         >
           {isLast ? submitLabel : nextLabel}
           {isLast ? <Check className="size-4" aria-hidden="true" /> : <ArrowRight className="size-4" aria-hidden="true" />}

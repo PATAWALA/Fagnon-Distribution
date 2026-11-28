@@ -21,15 +21,15 @@ export function CtaBanner({
           />
           <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
-              <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
+              <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
                 {title}
               </h2>
-              <p className="mt-5 text-lg leading-8 text-white/75">{children}</p>
+              <p className="mt-5 text-base leading-7 text-white/75">{children}</p>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row lg:shrink-0">
               <Link
                 href="/devis"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-8 py-4 text-base font-bold text-primary-foreground transition-colors hover:bg-primary/90"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-8 py-4 text-[15px] font-bold text-primary-foreground transition-colors hover:bg-primary/90"
               >
                 Demander un devis <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
@@ -37,7 +37,7 @@ export function CtaBanner({
                 href={whatsappLink("Bonjour Fagnon Distribution, j'ai un projet.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-full border border-white/25 px-8 py-4 text-base font-bold text-white transition-colors hover:bg-white/10"
+                className="inline-flex items-center justify-center rounded-full border border-white/25 px-8 py-4 text-[15px] font-bold text-white transition-colors hover:bg-white/10"
               >
                 Écrire sur WhatsApp
               </a>

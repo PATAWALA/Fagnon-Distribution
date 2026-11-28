@@ -124,7 +124,7 @@ export function QuoteForm() {
             href={whatsappLink(summary(values))}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-[#1fa855] px-6 py-3 text-base font-bold text-white shadow-sm transition-transform hover:scale-[1.02]"
+            className="inline-flex items-center gap-2 rounded-full bg-[#1fa855] px-6 py-3 text-[15px] font-bold text-white shadow-sm transition-transform hover:scale-[1.02]"
           >
             <MessageCircle className="size-4" aria-hidden="true" />
             Envoyer sur WhatsApp
