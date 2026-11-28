@@ -2,7 +2,7 @@ export const site = {
   name: "Fagnon Distribution",
   tagline: "Partenaire de vos projets BTP",
   description:
-    "Import de matériaux de finition depuis la Chine vers le Bénin : portes, carrelage, sanitaires et décoration. Sourcing, contrôle qualité et suivi logistique jusqu'au chantier.",
+    "Import de matériaux de finition depuis la Chine vers l'Afrique : portes, carrelage, sanitaires et décoration. Sourcing, contrôle qualité et suivi logistique jusqu'à destination en Afrique.",
   email: "fagnondistribution@gmail.com",
   phones: {
     benin: { label: "+229 97 75 53 85", tel: "+22997755385", wa: "22997755385" },
@@ -98,6 +98,6 @@ export const sourcingSteps = [
   },
   {
     title: "Nous suivons jusqu'à la livraison",
-    text: "Suivi logistique jusqu'à l'arrivée de la marchandise au Bénin.",
+    text: "Suivi logistique jusqu'à l'arrivée de la marchandise en Afrique.",
   },
 ];

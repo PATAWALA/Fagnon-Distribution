@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/page-hero";
+import { CtaBanner } from "@/components/cta-banner";
 import { Reveal } from "@/components/reveal";
 
 export const metadata: Metadata = {
@@ -42,25 +41,13 @@ export default function RealisationsPage() {
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-ink/70 to-transparent" />
-              <figcaption className="absolute bottom-0 p-6 text-lg font-extrabold text-white">{g.label}</figcaption>
+              <figcaption className="absolute bottom-0 p-6 text-xl font-extrabold text-white">{g.label}</figcaption>
             </figure>
           </Reveal>
         ))}
       </section>
 
-      <section className="mx-auto mt-16 max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-[2rem] bg-muted p-8 sm:flex-row sm:items-center sm:p-12">
-          <h2 className="max-w-lg text-2xl font-extrabold tracking-tight sm:text-3xl">
-            Un projet similaire ? Décrivez-le nous.
-          </h2>
-          <Link
-            href="/devis"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            Demander un devis <ArrowRight className="size-4" aria-hidden="true" />
-          </Link>
-        </div>
-      </section>
+      <CtaBanner title="Un projet similaire ?">Décrivez-le nous, nous vous répondons avec un chiffrage.</CtaBanner>
     </>
   );
 }

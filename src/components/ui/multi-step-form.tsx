@@ -64,7 +64,7 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const fieldShell =
   "w-full rounded-xl border bg-background px-4 py-3 text-sm text-foreground outline-none transition-[border-color,box-shadow] placeholder:text-muted-foreground/70 focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-ring/25";
 
-const labelClass = "flex items-center gap-1 text-sm font-semibold text-foreground";
+const labelClass = "flex items-center gap-1 text-base font-semibold text-foreground";
 
 export function MultiStepForm({
   steps,
@@ -198,13 +198,13 @@ export function MultiStepForm({
               <Check className="size-7" aria-hidden="true" />
             </motion.span>
             <h3 className="text-xl font-bold tracking-tight">{successTitle}</h3>
-            <p className="max-w-sm text-sm leading-6 text-muted-foreground">{successDescription}</p>
+            <p className="max-w-sm text-base leading-7 text-muted-foreground">{successDescription}</p>
           </div>
         )}
         <button
           type="button"
           onClick={reset}
-          className="mx-auto inline-flex items-center gap-2 rounded-full border bg-background px-5 py-2.5 text-sm font-semibold transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="mx-auto inline-flex items-center gap-2 rounded-full border bg-background px-5 py-2.5 text-base font-semibold transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <RotateCcw className="size-4" aria-hidden="true" />
           Nouvelle demande
@@ -229,7 +229,7 @@ export function MultiStepForm({
         {(title || description) && (
           <div className="flex flex-col gap-1.5">
             {title ? <h3 className="text-xl font-bold tracking-tight">{title}</h3> : null}
-            {description ? <p className="text-sm leading-6 text-muted-foreground">{description}</p> : null}
+            {description ? <p className="text-base leading-7 text-muted-foreground">{description}</p> : null}
           </div>
         )}
 
@@ -280,7 +280,7 @@ export function MultiStepForm({
                   >
                     <span
                       className={cn(
-                        "flex size-6 shrink-0 items-center justify-center rounded-full border text-[11px] font-bold tabular-nums transition-colors",
+                        "flex size-6 shrink-0 items-center justify-center rounded-full border text-xs font-bold tabular-nums transition-colors",
                         complete
                           ? "border-primary bg-primary text-primary-foreground"
                           : active
@@ -490,14 +490,14 @@ export function MultiStepForm({
           type="button"
           onClick={() => goTo(index - 1)}
           disabled={index === 0}
-          className="inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-40"
+          className="inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-base font-semibold text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-40"
         >
           <ArrowLeft className="size-4" aria-hidden="true" />
           {backLabel}
         </button>
         <button
           type="submit"
-          className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-primary-foreground shadow-sm transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+          className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-base font-bold text-primary-foreground shadow-sm transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
         >
           {isLast ? submitLabel : nextLabel}
           {isLast ? <Check className="size-4" aria-hidden="true" /> : <ArrowRight className="size-4" aria-hidden="true" />}

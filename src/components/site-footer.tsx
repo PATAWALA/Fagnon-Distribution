@@ -19,18 +19,18 @@ export async function SiteFooter() {
             />
             <div className="leading-tight">
               <p className="text-lg font-extrabold">Fagnon Distribution</p>
-              <p className="text-sm text-white/60">{site.tagline}</p>
+              <p className="text-base text-white/60">{site.tagline}</p>
             </div>
           </div>
-          <p className="mt-5 max-w-sm text-sm leading-6 text-white/70">
+          <p className="mt-5 max-w-sm text-base leading-7 text-white/70">
             Import de matériaux de finition depuis la Chine : portes, carrelage, sanitaires et décoration. Sourcing,
-            contrôle et suivi logistique jusqu'au Bénin.
+            contrôle et suivi logistique vers l'Afrique.
           </p>
         </div>
 
         <div>
-          <p className="text-sm font-bold uppercase tracking-wider text-white/60">Navigation</p>
-          <ul className="mt-4 space-y-2.5 text-sm">
+          <p className="text-base font-bold uppercase tracking-wider text-white/60">Navigation</p>
+          <ul className="mt-4 space-y-3 text-base">
             {nav.map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="text-white/80 transition-colors hover:text-white">
@@ -42,8 +42,8 @@ export async function SiteFooter() {
         </div>
 
         <div>
-          <p className="text-sm font-bold uppercase tracking-wider text-white/50">Produits</p>
-          <ul className="mt-4 space-y-2.5 text-sm">
+          <p className="text-base font-bold uppercase tracking-wider text-white/50">Produits</p>
+          <ul className="mt-4 space-y-3 text-base">
             {categories.map((c) => (
               <li key={c.slug}>
                 <Link href={`/produits#${c.slug}`} className="text-white/80 transition-colors hover:text-white">
@@ -60,15 +60,15 @@ export async function SiteFooter() {
         </div>
 
         <div>
-          <p className="text-sm font-bold uppercase tracking-wider text-white/50">Contact</p>
-          <ul className="mt-4 space-y-3 text-sm text-white/80">
+          <p className="text-base font-bold uppercase tracking-wider text-white/50">Contact</p>
+          <ul className="mt-4 space-y-3 text-base text-white/80">
             <li className="flex items-start gap-3">
               <Phone className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
               <span>
                 <a href={`tel:${site.phones.benin.tel}`} className="hover:text-white">
                   {site.phones.benin.label}
                 </a>
-                <span className="text-white/50"> (Bénin)</span>
+                <span className="text-white/60"> (Bénin)</span>
               </span>
             </li>
             <li className="flex items-start gap-3">
@@ -77,7 +77,7 @@ export async function SiteFooter() {
                 <a href={`tel:${site.phones.chine.tel}`} className="hover:text-white">
                   {site.phones.chine.label}
                 </a>
-                <span className="text-white/50"> (Chine)</span>
+                <span className="text-white/60"> (Chine)</span>
               </span>
             </li>
             <li className="flex items-start gap-3">
@@ -91,14 +91,14 @@ export async function SiteFooter() {
             href={whatsappLink("Bonjour Fagnon Distribution, j'ai un projet.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex rounded-full bg-white px-5 py-2.5 text-sm font-bold text-ink transition-colors hover:bg-white/90"
+            className="mt-6 inline-flex rounded-full bg-white px-5 py-2.5 text-base font-bold text-ink transition-colors hover:bg-white/90"
           >
             Écrire sur WhatsApp
           </a>
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="mx-auto max-w-7xl px-4 py-6 text-xs text-white/60 sm:px-6 lg:px-8">
+        <p className="mx-auto max-w-7xl px-4 py-6 text-sm text-white/60 sm:px-6 lg:px-8">
           © {new Date().getFullYear()} Fagnon Distribution. Tous droits réservés.
         </p>
       </div>

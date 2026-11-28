@@ -29,7 +29,7 @@ export default function DevisPage() {
               </span>
               <div>
                 <p className="font-bold">{title}</p>
-                <p className="mt-1 text-sm leading-6 text-muted-foreground">{text}</p>
+                <p className="mt-1 text-base leading-7 text-muted-foreground">{text}</p>
               </div>
             </li>
           ))}

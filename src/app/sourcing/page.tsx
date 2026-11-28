@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { BadgeCheck, Boxes, ClipboardCheck, Handshake, PackageCheck, Truck } from "lucide-react";
 import { PageHero } from "@/components/page-hero";
+import { CtaBanner } from "@/components/cta-banner";
 import { Reveal } from "@/components/reveal";
 import { sourcingSteps } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sourcing Chine",
   description:
-    "Agent de sourcing en Chine : négociation, contrôle qualité, regroupement de colis et suivi logistique jusqu'au Bénin.",
+    "Agent de sourcing en Chine : négociation, contrôle qualité, regroupement de colis et suivi logistique jusqu'à destination en Afrique.",
 };
 
 const services = [
-  "Négociation des prix avec les fournisseurs",
-  "Vérification des produits avant l'expédition",
-  "Mise en relation directe avec des fournisseurs",
-  "Regroupement de vos colis en un seul envoi",
-  "Groupage pour certaines petites quantités",
-  "Suivi de la logistique jusqu'à la livraison",
+  { icon: Handshake, title: "Négociation", text: "Discussion des prix avec les fournisseurs." },
+  { icon: ClipboardCheck, title: "Vérification", text: "Contrôle des produits avant l'expédition." },
+  { icon: BadgeCheck, title: "Mise en relation", text: "Contact direct avec des fournisseurs." },
+  { icon: Boxes, title: "Regroupement", text: "Vos colis réunis en un seul envoi." },
+  { icon: PackageCheck, title: "Groupage", text: "Possible pour certaines petites quantités." },
+  { icon: Truck, title: "Suivi logistique", text: "Jusqu'à la livraison en Afrique." },
 ];
 
 export default function SourcingPage() {
@@ -29,62 +29,60 @@ export default function SourcingPage() {
         l'envoyer en Afrique.
       </PageHero>
 
-      <section className="mx-auto mt-12 grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+      <section className="mx-auto mt-12 grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:px-8">
         <Reveal>
-          <div className="relative min-h-72 overflow-hidden rounded-[2rem] lg:h-full">
+          <div className="relative min-h-80 overflow-hidden rounded-[2rem] lg:h-full">
             <Image
               src="/images/plans.jpg"
               alt="Plans d'architecte étudiés sur une table"
               fill
-              sizes="(min-width: 1024px) 50vw, 100vw"
+              sizes="(min-width: 1024px) 40vw, 100vw"
               className="object-cover"
             />
           </div>
         </Reveal>
-        <Reveal delay={0.08}>
-          <div className="rounded-[2rem] border border-border bg-card p-7 sm:p-10">
-            <h2 className="text-2xl font-extrabold tracking-tight">Nos prestations</h2>
-            <ul className="mt-6 space-y-4">
-              {services.map((s) => (
-                <li key={s} className="flex gap-3 text-sm leading-6">
-                  <span className="mt-2 size-2 shrink-0 rounded-full bg-primary" aria-hidden="true" />
-                  {s}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </Reveal>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {services.map(({ icon: Icon, title, text }, i) => (
+            <Reveal key={title} delay={i * 0.05}>
+              <div className="h-full rounded-[1.75rem] border border-border bg-card p-7">
+                <span className="flex size-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                  <Icon className="size-6" aria-hidden="true" />
+                </span>
+                <h2 className="mt-5 text-xl font-bold">{title}</h2>
+                <p className="mt-2 text-base leading-7 text-muted-foreground">{text}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
       </section>
 
-      <section className="mx-auto mt-20 max-w-3xl px-4 sm:px-6">
+      <section className="mx-auto mt-24 max-w-3xl px-4 sm:px-6">
         <Reveal>
-          <h2 className="text-center text-3xl font-extrabold tracking-tight sm:text-4xl">Le parcours de votre commande</h2>
+          <h2 className="text-center text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">
+            Le parcours de votre commande
+          </h2>
         </Reveal>
-        <ol className="relative mt-12 space-y-8">
-          <span className="absolute left-[1.15rem] top-2 h-[calc(100%-1rem)] w-px bg-border" aria-hidden="true" />
+        <ol className="relative mt-14 space-y-8">
+          <span className="absolute left-[1.4rem] top-2 h-[calc(100%-1rem)] w-px bg-border" aria-hidden="true" />
           {sourcingSteps.map((s, i) => (
             <Reveal key={s.title}>
               <li className="relative flex gap-5">
-                <span className="relative z-10 flex size-10 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-extrabold text-primary-foreground">
+                <span className="relative z-10 flex size-12 shrink-0 items-center justify-center rounded-full bg-primary text-base font-extrabold text-primary-foreground">
                   {i + 1}
                 </span>
-                <div className="rounded-2xl border border-border bg-card p-5">
-                  <h3 className="font-bold">{s.title}</h3>
-                  <p className="mt-1 text-sm leading-6 text-muted-foreground">{s.text}</p>
+                <div className="flex-1 rounded-2xl border border-border bg-card p-6">
+                  <h3 className="text-lg font-bold">{s.title}</h3>
+                  <p className="mt-1.5 text-base leading-7 text-muted-foreground">{s.text}</p>
                 </div>
               </li>
             </Reveal>
           ))}
         </ol>
-        <div className="mt-12 text-center">
-          <Link
-            href="/devis"
-            className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            Demander un devis <ArrowRight className="size-4" aria-hidden="true" />
-          </Link>
-        </div>
       </section>
+
+      <CtaBanner title="Un achat à faire en Chine ?">
+        Décrivez ce que vous cherchez : produits, quantités, budget et délai.
+      </CtaBanner>
     </>
   );
 }

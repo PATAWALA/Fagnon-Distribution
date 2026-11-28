@@ -31,7 +31,7 @@ export function MobileTabBar() {
                 href={href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "relative flex h-14 flex-col items-center justify-center gap-0.5 rounded-[1.25rem] text-[11px] font-semibold transition-colors",
+                  "relative flex h-14 flex-col items-center justify-center gap-0.5 rounded-[1.25rem] text-xs font-semibold transition-colors",
                   active ? "text-primary-foreground" : "text-ink/60",
                 )}
               >

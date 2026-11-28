@@ -5,7 +5,7 @@ import { site, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contactez Fagnon Distribution au Bénin et en Chine par WhatsApp, téléphone ou email.",
+  description: "Contactez Fagnon Distribution (Bénin et Chine) par WhatsApp, téléphone ou email.",
 };
 
 export default function ContactPage() {
@@ -57,10 +57,10 @@ export default function ContactPage() {
               <Icon className="size-6" aria-hidden="true" />
             </span>
             <span className="min-w-0 flex-1">
-              <span className="block text-sm font-semibold text-muted-foreground">{title}</span>
+              <span className="block text-base font-semibold text-muted-foreground">{title}</span>
               <span className="block break-all text-lg font-extrabold">{value}</span>
             </span>
-            <span className="text-sm font-bold text-primary">{cta}</span>
+            <span className="text-base font-bold text-primary">{cta}</span>
           </a>
         ))}
       </section>

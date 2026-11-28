@@ -116,7 +116,7 @@ export function QuoteForm() {
       renderSuccess={(values) => (
         <div className="flex flex-col items-center gap-4 text-center">
           <h3 className="text-xl font-bold tracking-tight">Merci {values.nom?.split(" ")[0]}.</h3>
-          <p className="max-w-sm text-sm leading-6 text-muted-foreground">
+          <p className="max-w-sm text-base leading-7 text-muted-foreground">
             Votre demande n'est pas encore envoyée. Ouvrez WhatsApp ci-dessous : le message est déjà rédigé, il ne reste
             qu'à l'envoyer.
           </p>
@@ -124,7 +124,7 @@ export function QuoteForm() {
             href={whatsappLink(summary(values))}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-[#1fa855] px-6 py-3 text-sm font-bold text-white shadow-sm transition-transform hover:scale-[1.02]"
+            className="inline-flex items-center gap-2 rounded-full bg-[#1fa855] px-6 py-3 text-base font-bold text-white shadow-sm transition-transform hover:scale-[1.02]"
           >
             <MessageCircle className="size-4" aria-hidden="true" />
             Envoyer sur WhatsApp
