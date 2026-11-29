@@ -1,175 +1,134 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, Boxes, ClipboardCheck, Truck } from "lucide-react";
+import { CtaBand } from "@/components/cta-band";
 import { Reveal } from "@/components/reveal";
-import { RangeGallery } from "@/components/range-gallery";
-import { CtaBanner } from "@/components/cta-banner";
-import { categories, projectTypes, sourcingSteps } from "@/lib/site";
+import { categories } from "@/lib/site";
 
-const pillars = [
-  { icon: BadgeCheck, title: "Contact direct avec les fournisseurs", text: "Nous vous mettons en relation avec des fabricants et négocions les prix pour vous." },
-  { icon: ClipboardCheck, title: "Contrôle avant expédition", text: "La marchandise est vérifiée sur place, en Chine, avant de partir." },
-  { icon: Boxes, title: "Colis regroupés", text: "Vos achats sont réunis en un seul envoi. Groupage possible pour les petites quantités." },
-  { icon: Truck, title: "Suivi jusqu'à destination", text: "Nous suivons l'acheminement jusqu'à l'arrivée de la marchandise en Afrique." },
+const chantiers = [
+  { src: "/images/hotel-piscine.jpg", alt: "Hôtel avec piscine", label: "Hôtels et résidences" },
+  { src: "/images/sdb-blanche.jpg", alt: "Salle de bain blanche avec baignoire", label: "Salles de bain" },
+  { src: "/images/cuisine-bois.jpg", alt: "Cuisine en bois et marbre", label: "Cuisines" },
 ];
 
 export default function HomePage() {
   return (
     <>
-      {/* Hero */}
-      <section className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8 lg:pt-10">
-        <div className="relative isolate overflow-hidden rounded-[2rem] bg-ink lg:rounded-[2.5rem]">
+      {/* Ouverture */}
+      <section className="wrap grid gap-12 pt-12 lg:grid-cols-12 lg:items-end lg:gap-16 lg:pt-20">
+        <div className="lg:col-span-5 lg:pb-6">
+          <p className="eyebrow">Chine — Afrique</p>
+          <h1 className="display mt-6 text-5xl sm:text-6xl lg:text-[4.5rem]">
+            Les matériaux de finition de vos chantiers, importés de Chine.
+          </h1>
+          <p className="mt-8 max-w-md text-base leading-7 text-muted-foreground">
+            Portes, carrelage, sanitaires et décoration. Nous choisissons les fournisseurs, contrôlons la marchandise
+            sur place et suivons l'envoi jusqu'à destination.
+          </p>
+          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+            <Link href="/devis" className="btn">
+              Demander un devis
+            </Link>
+            <Link href="/produits" className="btn-outline">
+              Les produits
+            </Link>
+          </div>
+        </div>
+        <div className="relative aspect-[4/3] lg:col-span-7 lg:aspect-[5/4]">
           <Image
             src="/images/maison-nuit.jpg"
             alt="Villa moderne éclairée au crépuscule"
             fill
             preload
-            sizes="(min-width: 1280px) 1280px, 100vw"
-            className="-z-10 object-cover opacity-70"
+            sizes="(min-width: 1024px) 58vw, 100vw"
+            className="object-cover"
           />
-          <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/80 to-ink/40 lg:via-ink/70 lg:to-transparent" />
-          <div className="max-w-2xl px-6 py-16 sm:px-12 sm:py-24 lg:py-32">
-            <p className="inline-flex rounded-full bg-white/10 px-4 py-1.5 text-[13px] font-bold uppercase tracking-wider text-white backdrop-blur">
-              Chine <span className="mx-2 text-primary">→</span> Afrique
-            </p>
-            <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Matériaux de finition importés de Chine pour vos chantiers en Afrique.
-            </h1>
-            <p className="mt-6 max-w-xl text-base leading-7 text-white/85 sm:text-lg">
-              Portes, carrelage, sanitaires et décoration. Nous trouvons les fournisseurs, contrôlons la marchandise en
-              Chine et suivons l'acheminement jusqu'à votre chantier.
-            </p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Link
-                href="/devis"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-7 py-3.5 text-[15px] font-bold text-primary-foreground shadow-lg transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
-              >
-                Demander un devis
-                <ArrowRight className="size-4" aria-hidden="true" />
-              </Link>
-              <Link
-                href="/produits"
-                className="inline-flex items-center justify-center rounded-full border border-white/30 px-7 py-3.5 text-[15px] font-bold text-white transition-colors hover:bg-white/10"
-              >
-                Voir les produits
-              </Link>
-            </div>
-          </div>
         </div>
       </section>
 
-      {/* Catégories */}
-      <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8 lg:pt-28">
+      {/* Gamme */}
+      <section className="wrap mt-28 lg:mt-40">
         <Reveal>
-          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-            <div>
-              <p className="text-[13px] font-bold uppercase tracking-wider text-primary">Notre gamme</p>
-              <h2 className="mt-3 max-w-xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-                Portes, carrelage, sanitaires et décoration
-              </h2>
-            </div>
-            <Link href="/produits" className="inline-flex items-center gap-2 text-[15px] font-bold text-ink hover:text-primary">
-              Tout le catalogue <ArrowRight className="size-4" aria-hidden="true" />
+          <div className="flex items-end justify-between gap-6 border-b border-ink pb-6">
+            <h2 className="display text-4xl sm:text-5xl">La gamme</h2>
+            <Link href="/produits" className="link-arrow shrink-0">
+              Tous les produits
             </Link>
           </div>
         </Reveal>
-
-        <div className="mt-10">
-          <Reveal>
-            <RangeGallery categories={categories} />
-          </Reveal>
-        </div>
-      </section>
-
-      {/* Piliers */}
-      <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8 lg:pt-28">
-        <Reveal>
-          <p className="text-[13px] font-bold uppercase tracking-wider text-primary">Pourquoi Fagnon</p>
-          <h2 className="mt-3 max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Acheter en Chine sans être sur place
-          </h2>
-        </Reveal>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {pillars.map(({ icon: Icon, title, text }, i) => (
-            <Reveal key={title} delay={i * 0.06}>
-              <div className="h-full rounded-[1.75rem] border border-border bg-card p-6">
-                <span className="flex size-11 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-                  <Icon className="size-5" aria-hidden="true" />
-                </span>
-                <h3 className="mt-5 text-lg font-bold">{title}</h3>
-                <p className="mt-2 text-base leading-7 text-muted-foreground">{text}</p>
-              </div>
+        <div className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2">
+          {categories.map((c, i) => (
+            <Reveal key={c.slug} delay={(i % 2) * 0.08}>
+              <Link href={`/produits#${c.slug}`} className="group block">
+                <div className="relative aspect-[4/3] overflow-hidden bg-muted">
+                  <Image
+                    src={c.image}
+                    alt=""
+                    fill
+                    sizes="(min-width: 640px) 48vw, 100vw"
+                    className="object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.03]"
+                  />
+                </div>
+                <div className="mt-5 flex items-baseline justify-between gap-4 border-b border-border pb-5">
+                  <h3 className="display text-3xl transition-colors group-hover:text-primary">{c.name}</h3>
+                  <p className="text-right text-sm text-muted-foreground">{c.short}</p>
+                </div>
+              </Link>
             </Reveal>
           ))}
         </div>
       </section>
 
-      {/* Processus */}
-      <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8 lg:pt-28">
-        <div className="grid gap-12 rounded-[2rem] bg-muted p-6 sm:p-10 lg:grid-cols-[1fr_1.2fr] lg:gap-16 lg:p-14">
-          <Reveal>
-            <p className="text-[13px] font-bold uppercase tracking-wider text-primary">Comment ça marche</p>
-            <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">
-              De votre besoin à la livraison, en cinq étapes
-            </h2>
-            <Link
-              href="/sourcing"
-              className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-[15px] font-bold text-white transition-colors hover:bg-ink/90"
-            >
-              Découvrir le sourcing <ArrowRight className="size-4" aria-hidden="true" />
-            </Link>
-          </Reveal>
-          <ol className="relative space-y-7">
-            <span className="absolute left-[1.15rem] top-2 h-[calc(100%-1rem)] w-px bg-border" aria-hidden="true" />
-            {sourcingSteps.map((s, i) => (
-              <Reveal key={s.title} delay={i * 0.05}>
-                <li className="relative flex gap-5">
-                  <span className="relative z-10 flex size-10 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-extrabold text-primary-foreground">
-                    {i + 1}
-                  </span>
-                  <div>
-                    <h3 className="font-bold">{s.title}</h3>
-                    <p className="mt-1 text-base leading-7 text-muted-foreground">{s.text}</p>
-                  </div>
-                </li>
-              </Reveal>
-            ))}
-          </ol>
-        </div>
+      {/* Sourcing */}
+      <section className="wrap mt-28 grid gap-12 lg:mt-40 lg:grid-cols-12 lg:items-center lg:gap-20">
+        <Reveal className="lg:col-span-6">
+          <div className="relative aspect-[4/3]">
+            <Image
+              src="/images/plans.jpg"
+              alt="Plans d'architecte étudiés sur une table"
+              fill
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="object-cover"
+            />
+          </div>
+        </Reveal>
+        <Reveal delay={0.08} className="lg:col-span-5 lg:col-start-8">
+          <p className="eyebrow">Sourcing</p>
+          <h2 className="display mt-5 text-4xl sm:text-5xl">Un agent sur place, en Chine</h2>
+          <p className="mt-7 text-base leading-7 text-muted-foreground">
+            Vous achetez déjà sur des sites chinois ? Nous vérifions la marchandise avant l'envoi, regroupons vos colis
+            et suivons le transport.
+          </p>
+          <Link href="/sourcing" className="link-arrow mt-9">
+            Le détail du sourcing
+          </Link>
+        </Reveal>
       </section>
 
-      {/* Projets */}
-      <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8 lg:pt-28">
+      {/* Chantiers */}
+      <section className="wrap mt-28 lg:mt-40">
         <Reveal>
-          <p className="text-[13px] font-bold uppercase tracking-wider text-primary">Pour quels projets</p>
-          <h2 className="mt-3 max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Résidences, hôtels, salles de bain et cuisines
-          </h2>
+          <div className="flex items-end justify-between gap-6 border-b border-ink pb-6">
+            <h2 className="display text-4xl sm:text-5xl">Chantiers équipés</h2>
+            <Link href="/realisations" className="link-arrow shrink-0">
+              Voir les univers
+            </Link>
+          </div>
         </Reveal>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {projectTypes.map((p, i) => (
-            <Reveal key={p.name} delay={i * 0.06}>
-              <figure className="group overflow-hidden rounded-[1.75rem] border border-border bg-card">
-                <div className="relative aspect-[4/5] overflow-hidden">
-                  <Image
-                    src={p.image}
-                    alt={p.name}
-                    fill
-                    sizes="(min-width: 1024px) 25vw, 50vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
+        <div className="mt-12 grid gap-8 sm:grid-cols-3">
+          {chantiers.map((p, i) => (
+            <Reveal key={p.src} delay={i * 0.08}>
+              <figure>
+                <div className="relative aspect-[3/4] overflow-hidden bg-muted">
+                  <Image src={p.src} alt={p.alt} fill sizes="(min-width: 640px) 32vw, 100vw" className="object-cover" />
                 </div>
-                <figcaption className="p-5">
-                  <p className="font-bold">{p.name}</p>
-                  <p className="mt-1 text-base text-muted-foreground">{p.detail}</p>
-                </figcaption>
+                <figcaption className="mt-4 text-sm text-muted-foreground">{p.label}</figcaption>
               </figure>
             </Reveal>
           ))}
         </div>
       </section>
 
-      <CtaBanner />
+      <CtaBand />
     </>
   );
 }

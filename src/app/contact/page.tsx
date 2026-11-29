@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Mail, MessageCircle, Phone } from "lucide-react";
+import { ExtLink } from "@/components/ext-link";
 import { PageHero } from "@/components/page-hero";
 import { site, whatsappLink } from "@/lib/site";
 
@@ -8,61 +8,36 @@ export const metadata: Metadata = {
   description: "Contactez Fagnon Distribution (Bénin et Chine) par WhatsApp, téléphone ou email.",
 };
 
-export default function ContactPage() {
-  const cards = [
-    {
-      icon: MessageCircle,
-      title: "WhatsApp Bénin",
-      value: site.phones.benin.label,
-      href: whatsappLink("Bonjour Fagnon Distribution.", "benin"),
-      cta: "Écrire",
-    },
-    {
-      icon: MessageCircle,
-      title: "WhatsApp Chine",
-      value: site.phones.chine.label,
-      href: whatsappLink("Bonjour Fagnon Distribution.", "chine"),
-      cta: "Écrire",
-    },
-    {
-      icon: Phone,
-      title: "Appeler (Bénin)",
-      value: site.phones.benin.label,
-      href: `tel:${site.phones.benin.tel}`,
-      cta: "Appeler",
-    },
-    {
-      icon: Mail,
-      title: "Email",
-      value: site.email,
-      href: `mailto:${site.email}`,
-      cta: "Envoyer",
-    },
-  ];
+const lignes = [
+  { label: "WhatsApp Bénin", value: site.phones.benin.label, href: whatsappLink("Bonjour Fagnon Distribution.", "benin") },
+  { label: "WhatsApp Chine", value: site.phones.chine.label, href: whatsappLink("Bonjour Fagnon Distribution.", "chine") },
+  { label: "Téléphone", value: site.phones.benin.label, href: `tel:${site.phones.benin.tel}` },
+  { label: "Email", value: site.email, href: `mailto:${site.email}` },
+];
 
+export default function ContactPage() {
   return (
     <>
       <PageHero eyebrow="Contact" title="Une question, un projet ?">
-        Le moyen le plus rapide est WhatsApp. Nous avons un contact au Bénin et un contact en Chine.
+        Le plus rapide est WhatsApp. Nous avons un contact au Bénin et un contact en Chine.
       </PageHero>
-      <section className="mx-auto mt-12 grid max-w-7xl gap-4 px-4 sm:grid-cols-2 sm:px-6 lg:px-8">
-        {cards.map(({ icon: Icon, title, value, href, cta }) => (
-          <a
-            key={title}
-            href={href}
-            {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-            className="group flex items-center gap-5 rounded-[1.75rem] border border-border bg-card p-6 transition-colors hover:border-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-          >
-            <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-              <Icon className="size-6" aria-hidden="true" />
-            </span>
-            <span className="min-w-0 flex-1">
-              <span className="block text-[15px] font-semibold text-muted-foreground">{title}</span>
-              <span className="block break-all text-lg font-extrabold">{value}</span>
-            </span>
-            <span className="text-[15px] font-bold text-primary">{cta}</span>
-          </a>
-        ))}
+
+      <section className="wrap mt-16 lg:mt-24">
+        <ul className="border-t border-ink">
+          {lignes.map((l) => (
+            <li key={l.label}>
+              <ExtLink
+                href={l.href}
+                className="group flex flex-col gap-1 border-b border-border py-7 sm:flex-row sm:items-baseline sm:justify-between"
+              >
+                <span className="eyebrow">{l.label}</span>
+                <span className="display break-all text-3xl transition-colors group-hover:text-primary sm:text-4xl">
+                  {l.value}
+                </span>
+              </ExtLink>
+            </li>
+          ))}
+        </ul>
       </section>
     </>
   );
