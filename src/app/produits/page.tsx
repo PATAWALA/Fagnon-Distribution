@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function ProduitsPage() {
   return (
     <>
-      <PageHero eyebrow="Produits" title="La finition de vos bâtiments">
+      <PageHero eyebrow="Produits" title="La finition de vos bâtiments" image="/images/carrelage-noir.jpg">
         Portes, carrelage, sanitaires et décoration, importés de Chine et contrôlés avant l'expédition.
       </PageHero>
 

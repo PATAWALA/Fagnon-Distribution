@@ -23,7 +23,7 @@ const gallery = [
 export default function RealisationsPage() {
   return (
     <>
-      <PageHero eyebrow="Chantiers" title="Les univers que nous équipons">
+      <PageHero eyebrow="Chantiers" title="Les univers que nous équipons" image="/images/hotel-piscine.jpg">
         Photographies d'illustration.
       </PageHero>
 

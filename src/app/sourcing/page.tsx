@@ -22,7 +22,7 @@ const prestations = [
 export default function SourcingPage() {
   return (
     <>
-      <PageHero eyebrow="Sourcing" title="Votre agent sur place, en Chine">
+      <PageHero eyebrow="Sourcing" title="Votre agent sur place, en Chine" image="/images/plans.jpg">
         Vous achetez déjà sur des sites chinois ? Nous sommes sur place et vérifions la marchandise avant de
         l'envoyer en Afrique.
       </PageHero>
@@ -31,8 +31,8 @@ export default function SourcingPage() {
         <Reveal className="lg:col-span-6">
           <div className="relative aspect-[4/5]">
             <Image
-              src="/images/plans.jpg"
-              alt="Plans d'architecte étudiés sur une table"
+              src="/images/carrelage-metro.jpg"
+              alt="Faïence blanche, robinet chromé et évier"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover"

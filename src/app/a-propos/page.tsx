@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function AProposPage() {
   return (
     <>
-      <PageHero eyebrow="À propos" title="Entre la Chine et l'Afrique" />
+      <PageHero eyebrow="À propos" title="Entre la Chine et l'Afrique" image="/images/maison-bois.jpg" />
 
       <section className="wrap mt-16 grid gap-12 lg:mt-24 lg:grid-cols-12 lg:items-center lg:gap-20">
         <Reveal className="lg:col-span-5">

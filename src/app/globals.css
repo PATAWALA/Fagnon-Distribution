@@ -121,6 +121,38 @@ body {
     background: var(--ink);
     color: #fff;
   }
+  .btn-light,
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    padding: 1rem 1.9rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    border: 1px solid #fff;
+    transition:
+      background-color 0.25s,
+      color 0.25s;
+  }
+  .btn-light {
+    background: #fff;
+    color: var(--ink);
+  }
+  .btn-light:hover {
+    background: transparent;
+    color: #fff;
+  }
+  .btn-ghost {
+    background: transparent;
+    color: #fff;
+  }
+  .btn-ghost:hover {
+    background: #fff;
+    color: var(--ink);
+  }
   [aria-disabled="true"] {
     cursor: default;
   }

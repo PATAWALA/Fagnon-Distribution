@@ -14,68 +14,63 @@ export default function HomePage() {
   return (
     <>
       {/* Ouverture */}
-      <section className="wrap grid gap-12 pt-12 lg:grid-cols-12 lg:items-end lg:gap-16 lg:pt-20">
-        <div className="lg:col-span-5 lg:pb-6">
-          <p className="eyebrow">Chine — Afrique</p>
-          <h1 className="display mt-6 text-5xl sm:text-6xl lg:text-[4.5rem]">
+      <section className="relative isolate flex min-h-[calc(100svh-5rem)] items-end overflow-hidden bg-ink">
+        <Image
+          src="/images/maison-nuit.jpg"
+          alt="Villa moderne éclairée au crépuscule"
+          fill
+          preload
+          sizes="100vw"
+          className="-z-20 object-cover"
+        />
+        <div className="absolute inset-0 -z-10 bg-ink/45" aria-hidden="true" />
+        <div className="wrap pb-14 pt-32 text-white lg:pb-20">
+          <p className="eyebrow !text-white/75">Chine — Afrique</p>
+          <h1 className="display mt-6 max-w-4xl text-5xl sm:text-6xl lg:text-[5.5rem]">
             Les matériaux de finition de vos chantiers, importés de Chine.
           </h1>
-          <p className="mt-8 max-w-md text-base leading-7 text-muted-foreground">
-            Portes, carrelage, sanitaires et décoration. Nous choisissons les fournisseurs, contrôlons la marchandise
-            sur place et suivons l'envoi jusqu'à destination.
+          <p className="mt-7 max-w-lg text-base leading-7 text-white/85">
+            Portes, carrelage, sanitaires et décoration, contrôlés sur place avant l'expédition.
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <Link href="/devis" className="btn">
+            <Link href="/devis" className="btn-light">
               Demander un devis
             </Link>
-            <Link href="/produits" className="btn-outline">
+            <Link href="/produits" className="btn-ghost">
               Les produits
             </Link>
           </div>
         </div>
-        <div className="relative aspect-[4/3] lg:col-span-7 lg:aspect-[5/4]">
-          <Image
-            src="/images/maison-nuit.jpg"
-            alt="Villa moderne éclairée au crépuscule"
-            fill
-            preload
-            sizes="(min-width: 1024px) 58vw, 100vw"
-            className="object-cover"
-          />
-        </div>
       </section>
 
-      {/* Gamme */}
-      <section className="wrap mt-28 lg:mt-40">
-        <Reveal>
-          <div className="flex items-end justify-between gap-6 border-b border-ink pb-6">
-            <h2 className="display text-4xl sm:text-5xl">La gamme</h2>
-            <Link href="/produits" className="link-arrow shrink-0">
-              Tous les produits
-            </Link>
-          </div>
-        </Reveal>
-        <div className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2">
-          {categories.map((c, i) => (
-            <Reveal key={c.slug} delay={(i % 2) * 0.08}>
-              <Link href={`/produits#${c.slug}`} className="group block">
-                <div className="relative aspect-[4/3] overflow-hidden bg-muted">
-                  <Image
-                    src={c.image}
-                    alt=""
-                    fill
-                    sizes="(min-width: 640px) 48vw, 100vw"
-                    className="object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.03]"
-                  />
-                </div>
-                <div className="mt-5 flex items-baseline justify-between gap-4 border-b border-border pb-5">
-                  <h3 className="display text-3xl transition-colors group-hover:text-primary">{c.name}</h3>
-                  <p className="text-right text-sm text-muted-foreground">{c.short}</p>
+      {/* Gamme : quatre panneaux pleine largeur */}
+      <section aria-label="La gamme">
+        <ul className="grid sm:grid-cols-2 lg:grid-cols-4">
+          {categories.map((c) => (
+            <li key={c.slug}>
+              <Link
+                href={`/produits#${c.slug}`}
+                className="group relative isolate flex h-[24rem] items-end overflow-hidden bg-ink lg:h-[34rem]"
+              >
+                <Image
+                  src={c.image}
+                  alt=""
+                  fill
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                  className="-z-20 object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
+                />
+                <div
+                  className="absolute inset-0 -z-10 bg-ink/35 transition-colors duration-500 group-hover:bg-ink/15"
+                  aria-hidden="true"
+                />
+                <div className="p-7 text-white">
+                  <h2 className="display text-4xl">{c.name}</h2>
+                  <p className="mt-2 text-sm text-white/85">{c.short}</p>
                 </div>
               </Link>
-            </Reveal>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
 
       {/* Sourcing */}
