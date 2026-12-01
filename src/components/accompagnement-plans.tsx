@@ -1,14 +1,6 @@
-import type { Metadata } from "next";
 import { ExtLink } from "@/components/ext-link";
-import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import { whatsappLink } from "@/lib/site";
-
-export const metadata: Metadata = {
-  title: "Accompagnement",
-  description:
-    "Orientation gratuite pour lancer un projet, ou accompagnement personnalisé payant : réservation, échange avec le fondateur, travail sur votre projet.",
-};
 
 /**
  * Tarif de l'accompagnement payant : à renseigner (ex. "50 000 FCFA").
@@ -55,14 +47,17 @@ const deroule = [
   { titre: "Nous travaillons ensemble", texte: "Appel en direct, sur votre projet." },
 ];
 
-export default function AccompagnementPage() {
+export function AccompagnementPlans() {
   return (
     <>
-      <PageHero eyebrow="Accompagnement" title="Deux façons d'être guidé">
-        Un conseil pour démarrer, ou un suivi complet de votre projet.
-      </PageHero>
-
-      <section className="wrap mt-16 lg:mt-24" aria-label="Formules">
+      <section id="accompagnement" className="wrap mt-24 scroll-mt-24 lg:mt-36" aria-label="Accompagnement">
+        <Reveal>
+          <h2 className="display text-4xl sm:text-5xl">Besoin d'être guidé ?</h2>
+          <p className="mt-4 max-w-md text-base leading-7 text-muted-foreground">
+            Un conseil pour démarrer, ou un suivi complet de votre projet.
+          </p>
+        </Reveal>
+        <div className="mt-12">
         <div className="grid gap-px bg-border lg:grid-cols-2">
           {formules.map((f, i) => (
             <Reveal key={f.nom} delay={i * 0.08} className="bg-background">
@@ -96,6 +91,7 @@ export default function AccompagnementPage() {
               </article>
             </Reveal>
           ))}
+        </div>
         </div>
       </section>
 

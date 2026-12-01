@@ -37,7 +37,7 @@ export default function HomePage() {
             Portes, portails, carrelage, sanitaires et décoration, contrôlés sur place avant l'expédition.
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <Link href="/devis" className="btn-light">
+            <Link href="/contact#devis" className="btn-light">
               Demander un devis
             </Link>
             <Link href="/catalogue" className="btn-ghost">

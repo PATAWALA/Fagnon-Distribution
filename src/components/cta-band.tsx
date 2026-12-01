@@ -19,7 +19,7 @@ export function CtaBand({
             <p className="mt-4 text-base text-muted-foreground">{children}</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Link href="/devis" className="btn">
+            <Link href="/contact#devis" className="btn">
               Demander un devis
             </Link>
             <ExtLink href={whatsappLink("Bonjour Fagnon Distribution, j'ai un projet.")} className="btn-outline">

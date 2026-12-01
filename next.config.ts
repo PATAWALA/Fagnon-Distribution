@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [{ source: "/produits", destination: "/catalogue", permanent: true },
       { source: "/sourcing", destination: "/services", permanent: true },
+      { source: "/devis", destination: "/contact#devis", permanent: true },
+      { source: "/accompagnement", destination: "/contact#accompagnement", permanent: true },
     ];
   },
   turbopack: {

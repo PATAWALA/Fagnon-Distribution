@@ -32,14 +32,8 @@ const tabs = [
   {
     href: "/services",
     label: "Services",
-    match: ["/services", "/accompagnement"],
+    match: ["/services"],
     icon: icon(<path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10" />),
-  },
-  {
-    href: "/devis",
-    label: "Devis",
-    match: ["/devis"],
-    icon: icon(<path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7" />),
   },
   {
     href: "/contact",
@@ -58,7 +52,7 @@ export function MobileTabBar() {
       aria-label="Navigation rapide"
       className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background pb-[env(safe-area-inset-bottom)] lg:hidden"
     >
-      <ul className="grid grid-cols-5">
+      <ul className="grid grid-cols-4">
         {tabs.map((t) => {
           const active = t.exact ? pathname === "/" : t.match.some((m) => pathname.startsWith(m));
           return (

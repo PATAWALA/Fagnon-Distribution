@@ -64,7 +64,7 @@ export function CatalogueView({ active }: { active?: string }) {
             <p className="mt-4 max-w-sm text-base leading-7 text-muted-foreground">
               Décrivez ce que vous cherchez, nous vous envoyons les modèles disponibles.
             </p>
-            <Link href="/devis" className="btn mt-8">
+            <Link href="/contact#devis" className="btn mt-8">
               Demander un devis
             </Link>
           </div>

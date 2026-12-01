@@ -58,8 +58,8 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link href="/devis" className="btn hidden !px-6 !py-3 lg:inline-flex">
-            Devis
+          <Link href="/contact" className="btn hidden !px-6 !py-3 lg:inline-flex">
+            Contact
           </Link>
           <button
             type="button"
@@ -76,7 +76,7 @@ export function SiteHeader() {
       {open ? (
         <nav id="menu-mobile" aria-label="Navigation mobile" className="border-t border-border bg-background lg:hidden">
           <ul className="wrap py-4">
-            {[...nav, { href: "/devis", label: "Demander un devis" }].map((item) => (
+            {[...nav, { href: "/contact", label: "Contact" }].map((item) => (
               <li key={item.href} className="border-b border-border last:border-0">
                 <Link
                   href={item.href}

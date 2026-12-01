@@ -106,7 +106,7 @@ export default function ServicesPage() {
                 Une orientation gratuite, ou un accompagnement personnalisé sur votre projet.
               </p>
             </div>
-            <Link href="/accompagnement" className="btn">
+            <Link href="/contact#accompagnement" className="btn">
               Voir l'accompagnement
             </Link>
           </div>

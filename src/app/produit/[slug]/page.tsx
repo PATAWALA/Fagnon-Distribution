@@ -65,7 +65,7 @@ export default async function ProduitPage({ params }: PageProps<"/produit/[slug]
           </dl>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <Link href={`/devis?produit=${product.slug}`} className="btn">
+            <Link href={`/contact?produit=${product.slug}#devis`} className="btn">
               Demander un devis
             </Link>
             <ExtLink

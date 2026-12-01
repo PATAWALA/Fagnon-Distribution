@@ -27,7 +27,6 @@ export const nav = [
   { href: "/services", label: "Services" },
   { href: "/realisations", label: "Chantiers" },
   { href: "/a-propos", label: "À propos" },
-  { href: "/contact", label: "Contact" },
 ] as const;
 
 export type Category = {
