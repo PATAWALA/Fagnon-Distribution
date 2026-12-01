@@ -10,9 +10,12 @@ export const site = {
   tagline: "Partenaire de vos projets BTP",
   description:
     "Import de matériaux de finition depuis la Chine vers l'Afrique : portes, portails, carrelage, sanitaires et décoration. Sourcing, contrôle qualité et suivi logistique jusqu'à destination.",
-  email: "fagnondistribution@gmail.com",
+  rccm: "RB/COT/21 A 66580",
+  founded: 2021,
+  tiktok: "@fagnon.distribution",
+  email: "contactfagnondistribution@gmail.com",
   phones: {
-    benin: { label: "+229 97 75 53 85", tel: "+22997755385", wa: "22997755385" },
+    benin: { label: "+229 59 68 30 03", tel: "+22959683003", wa: "22959683003" },
     chine: { label: "+86 132 6801 8526", tel: "+8613268018526", wa: "8613268018526" },
   },
 } as const;

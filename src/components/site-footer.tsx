@@ -54,12 +54,15 @@ export async function SiteFooter() {
             <li className="break-all">
               <ExtLink href={`mailto:${site.email}`}>{site.email}</ExtLink>
             </li>
+            <li>
+              <ExtLink href="https://www.tiktok.com/@fagnon.distribution">TikTok {site.tiktok}</ExtLink>
+            </li>
           </ul>
         </div>
       </div>
       <div className="border-t border-white/15">
         <div className="wrap flex flex-col gap-2 py-6 text-xs text-white/55 sm:flex-row sm:justify-between">
-          <p>© {new Date().getFullYear()} Fagnon Distribution</p>
+          <p>© {new Date().getFullYear()} Fagnon Distribution · RCCM {site.rccm}</p>
           <p>Version de démonstration : contacts et envois désactivés.</p>
         </div>
       </div>
