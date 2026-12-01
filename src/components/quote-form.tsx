@@ -1,6 +1,8 @@
 "use client";
 
+import { useSearchParams } from "next/navigation";
 import { useState } from "react";
+import { getCategory, getProduct } from "@/lib/catalogue";
 import { categories } from "@/lib/site";
 
 const field =
@@ -9,6 +11,8 @@ const label = "eyebrow block";
 
 export function QuoteForm() {
   const [sent, setSent] = useState(false);
+  const ref = getProduct(useSearchParams().get("produit") ?? "");
+  const refCategory = ref ? getCategory(ref.category)?.name : undefined;
 
   if (sent) {
     return (
@@ -33,7 +37,7 @@ export function QuoteForm() {
         <label htmlFor="produit" className={label}>
           Produits concernés
         </label>
-        <select id="produit" name="produit" required defaultValue="" className={field}>
+        <select id="produit" name="produit" required defaultValue={refCategory ?? ""} className={field}>
           <option value="" disabled>
             Choisir
           </option>
@@ -53,6 +57,7 @@ export function QuoteForm() {
           name="besoin"
           required
           rows={4}
+          defaultValue={ref ? `Produit : ${ref.name}\n` : ""}
           placeholder="Quantités ou surface, délai souhaité, précisions"
           className={field}
         />

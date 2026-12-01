@@ -30,14 +30,14 @@ export default function HomePage() {
             Les matériaux de finition de vos chantiers, importés de Chine.
           </h1>
           <p className="mt-7 max-w-lg text-base leading-7 text-white/85">
-            Portes, carrelage, sanitaires et décoration, contrôlés sur place avant l'expédition.
+            Portes, portails, carrelage, sanitaires et décoration, contrôlés sur place avant l'expédition.
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Link href="/devis" className="btn-light">
               Demander un devis
             </Link>
-            <Link href="/produits" className="btn-ghost">
-              Les produits
+            <Link href="/catalogue" className="btn-ghost">
+              Le catalogue
             </Link>
           </div>
         </div>
@@ -45,26 +45,26 @@ export default function HomePage() {
 
       {/* Gamme : quatre panneaux pleine largeur */}
       <section aria-label="La gamme">
-        <ul className="grid sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid grid-cols-2 lg:grid-cols-5">
           {categories.map((c) => (
-            <li key={c.slug}>
+            <li key={c.slug} className="last:col-span-2 lg:last:col-span-1">
               <Link
-                href={`/produits#${c.slug}`}
-                className="group relative isolate flex h-[24rem] items-end overflow-hidden bg-ink lg:h-[34rem]"
+                href={`/catalogue/${c.slug}`}
+                className="group relative isolate flex h-[16rem] items-end overflow-hidden bg-ink sm:h-[24rem] lg:h-[34rem]"
               >
                 <Image
                   src={c.image}
                   alt=""
                   fill
-                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                  sizes="(min-width: 1024px) 20vw, 50vw"
                   className="-z-20 object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
                 />
                 <div
                   className="absolute inset-0 -z-10 bg-ink/35 transition-colors duration-500 group-hover:bg-ink/15"
                   aria-hidden="true"
                 />
-                <div className="p-7 text-white">
-                  <h2 className="display text-4xl">{c.name}</h2>
+                <div className="p-4 text-white sm:p-7">
+                  <h2 className="display text-3xl sm:text-4xl">{c.name}</h2>
                   <p className="mt-2 text-sm text-white/85">{c.short}</p>
                 </div>
               </Link>

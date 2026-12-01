@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { PageHero } from "@/components/page-hero";
 import { QuoteForm } from "@/components/quote-form";
 
@@ -15,7 +16,9 @@ export default function DevisPage() {
       </PageHero>
       <section className="wrap mt-16 lg:mt-24">
         <div className="max-w-2xl">
-          <QuoteForm />
+          <Suspense>
+            <QuoteForm />
+          </Suspense>
         </div>
       </section>
     </>

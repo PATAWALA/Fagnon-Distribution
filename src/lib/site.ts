@@ -9,7 +9,7 @@ export const site = {
   name: "Fagnon Distribution",
   tagline: "Partenaire de vos projets BTP",
   description:
-    "Import de matériaux de finition depuis la Chine vers l'Afrique : portes, carrelage, sanitaires et décoration. Sourcing, contrôle qualité et suivi logistique jusqu'à destination.",
+    "Import de matériaux de finition depuis la Chine vers l'Afrique : portes, portails, carrelage, sanitaires et décoration. Sourcing, contrôle qualité et suivi logistique jusqu'à destination.",
   email: "fagnondistribution@gmail.com",
   phones: {
     benin: { label: "+229 97 75 53 85", tel: "+22997755385", wa: "22997755385" },
@@ -23,7 +23,7 @@ export function whatsappLink(message?: string, who: "benin" | "chine" = "benin")
 }
 
 export const nav = [
-  { href: "/produits", label: "Produits" },
+  { href: "/catalogue", label: "Catalogue" },
   { href: "/sourcing", label: "Sourcing" },
   { href: "/realisations", label: "Chantiers" },
   { href: "/a-propos", label: "À propos" },
@@ -36,42 +36,42 @@ export type Category = {
   short: string;
   description: string;
   image: string;
-  items: string[];
 };
 
 export const categories: Category[] = [
   {
     slug: "portes",
     name: "Portes",
-    short: "Intérieures, d'entrée, de chambre",
-    description:
-      "Portes d'intérieur, d'entrée et de chambre pour logements, hôtels et bureaux, en finition bois, laquée ou métallique.",
-    image: "/images/maison-bois.jpg",
-    items: ["Portes d'intérieur", "Portes d'entrée", "Portes de chambre d'hôtel", "Portes sécurisées"],
+    short: "Entrée, intérieur",
+    description: "Portes d'entrée et d'intérieur : finitions bois, cuivrées, laquées ou métalliques.",
+    image: "/catalogue/portes/porte-bois-ajouree.jpg",
   },
   {
     slug: "carrelage",
     name: "Carrelage",
-    short: "Sols et murs, grands formats",
-    description: "Carrelage de sol et de mur en grands formats, en finitions effet marbre, pierre ou béton.",
+    short: "Sols et murs",
+    description: "Carrelage de sol et de mur, grands formats inclus.",
     image: "/images/carrelage-noir.jpg",
-    items: ["Grands formats", "Effet marbre", "Effet pierre et béton", "Faïence murale"],
   },
   {
     slug: "sanitaires",
     name: "Sanitaires",
-    short: "Lavabos, WC, douches, robinetterie",
-    description:
-      "Lavabos, vasques, WC, baignoires, douches et robinetterie, pour les salles de bain comme pour les sanitaires collectifs d'hôtels et de bureaux.",
-    image: "/images/sanitaires.jpg",
-    items: ["Lavabos et vasques", "WC", "Baignoires et douches", "Robinetterie"],
+    short: "Baignoires, WC, vasques",
+    description: "Baignoires, WC, vasques et plans de toilette.",
+    image: "/catalogue/sanitaires/baignoire-beige-ovale.jpg",
+  },
+  {
+    slug: "portails",
+    name: "Portails",
+    short: "Battants, coulissants",
+    description: "Portails battants et coulissants en aluminium.",
+    image: "/catalogue/portails/portail-battant-prune.jpg",
   },
   {
     slug: "decoration",
     name: "Décoration",
-    short: "Luminaires, miroirs, accessoires",
-    description: "Luminaires, miroirs, éléments décoratifs et accessoires d'ameublement pour finir les intérieurs.",
-    image: "/images/deco-salon.jpg",
-    items: ["Luminaires", "Miroirs", "Accessoires", "Ameublement"],
+    short: "Luminaires",
+    description: "Luminaires et éléments décoratifs pour finir les intérieurs.",
+    image: "/catalogue/decoration/suspension-anneau.jpg",
   },
 ];

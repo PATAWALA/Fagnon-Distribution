@@ -10,7 +10,7 @@ export async function SiteFooter() {
         <div>
           <p className="display text-2xl uppercase tracking-[0.14em]">Fagnon Distribution</p>
           <p className="mt-5 max-w-xs text-sm leading-6 text-white/70">
-            Import de matériaux de finition depuis la Chine : portes, carrelage, sanitaires et décoration.
+            Import de matériaux de finition depuis la Chine : portes, portails, carrelage, sanitaires et décoration.
           </p>
         </div>
 
@@ -32,7 +32,7 @@ export async function SiteFooter() {
           <ul className="mt-5 space-y-3 text-sm">
             {categories.map((c) => (
               <li key={c.slug}>
-                <Link href={`/produits#${c.slug}`} className="text-white/85 transition-colors hover:text-white">
+                <Link href={`/catalogue/${c.slug}`} className="text-white/85 transition-colors hover:text-white">
                   {c.name}
                 </Link>
               </li>

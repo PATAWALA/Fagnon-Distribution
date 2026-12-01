@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { MobileTabBar } from "@/components/mobile-tab-bar";
 import { site } from "@/lib/site";
 
 const manrope = Manrope({
@@ -37,6 +38,7 @@ export const viewport: Viewport = {
   themeColor: "#f6f3ee",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -53,7 +55,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="contenu" className="flex-1">
           {children}
         </main>
-        <SiteFooter />
+        <div className="bg-ink pb-[calc(4rem+env(safe-area-inset-bottom))] lg:pb-0">
+          <SiteFooter />
+        </div>
+        <MobileTabBar />
       </body>
     </html>
   );

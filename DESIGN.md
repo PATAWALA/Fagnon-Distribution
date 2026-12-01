@@ -17,7 +17,8 @@ Ce que l'on évite : le « look SaaS » (dégradés, cartes arrondies, pastilles
 3. **Pas de cartes.** On sépare par des filets fins (1 px) et par l'espace, pas par des boîtes.
 4. **Pas de pastilles d'icônes.** Pas de « puce ronde + icône » devant les titres.
 5. **Pas d'étapes numérotées 1-2-3**, pas de frises chronologiques, pas de listes de « piliers ».
-6. **Pas d'éléments flottants** (bouton WhatsApp, barre d'onglets en pilule, popups).
+6. **Pas d'éléments flottants** (bouton WhatsApp, barre d'onglets en pilule, popups). Seule exception, demandée par
+   le client : la barre d'onglets mobile fixée en bas (voir Composants).
 7. **Textes courts et factuels.** Aucune formule commerciale (« sans souci », « sur mesure », « leader »).
    Une idée par phrase. Ne rien affirmer que l'entreprise ne puisse prouver.
 
@@ -47,6 +48,13 @@ Le rouge ne remplit jamais une surface. Les blocs sombres sont d'un noir chaud u
 - **Bouton secondaire** (`.btn-outline`) : contour encre 1 px, fond transparent.
 - **Lien d'action** (`.link-arrow`) : capitales espacées, soulignement fin. Pas d'icône.
 - **Champs** : rectangle à bordure fine sur fond clair, libellé en capitales au-dessus.
+- **Barre d'onglets mobile** : fixée en bas, moins de 1024 px uniquement. Cinq entrées (Accueil, Catalogue, Sourcing,
+  Devis, Contact), icône au trait de 1,5 px au-dessus d'un libellé en capitales. Fond uni, filet supérieur 1 px,
+  rectangulaire. Onglet actif : filet encre de 2 px en haut et texte encre. Aucune pilule, aucune animation.
+- **Catalogue** : onglets de famille en texte souligné (jamais en pastilles), défilement horizontal sur mobile, collés
+  sous l'en-tête. Grille de produits : 2 colonnes sur mobile, 3 puis 4. Chaque carte : photo 4:5, type en étiquette, nom
+  en serif, bouton « En savoir plus » pleine largeur. La fiche produit : galerie, liste de caractéristiques en lignes
+  à filets, « Demander un devis ». Ne lister que des caractéristiques connues.
 - **En-tête** : fond uni, filet inférieur, navigation en capitales fines. Sur mobile : bouton « Menu » texte, liste en
   grand serif.
 - **Images** : rectangles nets, jamais en pastille ni à coins arrondis. Survol : zoom très lent (≤ 3 %).
