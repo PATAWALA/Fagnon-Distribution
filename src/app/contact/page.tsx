@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ExtLink } from "@/components/ext-link";
 import { PageHero } from "@/components/page-hero";
 import { site, whatsappLink } from "@/lib/site";
@@ -38,6 +39,12 @@ export default function ContactPage() {
             </li>
           ))}
         </ul>
+        <p className="mt-10 text-base text-muted-foreground">
+          Besoin de conseils pour un projet ?{" "}
+          <Link href="/accompagnement" className="link-arrow">
+            Voir l'accompagnement
+          </Link>
+        </p>
       </section>
     </>
   );

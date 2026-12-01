@@ -30,9 +30,9 @@ const tabs = [
     icon: icon(<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" />),
   },
   {
-    href: "/sourcing",
-    label: "Sourcing",
-    match: ["/sourcing"],
+    href: "/services",
+    label: "Services",
+    match: ["/services", "/accompagnement"],
     icon: icon(<path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10" />),
   },
   {

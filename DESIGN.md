@@ -48,7 +48,7 @@ Le rouge ne remplit jamais une surface. Les blocs sombres sont d'un noir chaud u
 - **Bouton secondaire** (`.btn-outline`) : contour encre 1 px, fond transparent.
 - **Lien d'action** (`.link-arrow`) : capitales espacées, soulignement fin. Pas d'icône.
 - **Champs** : rectangle à bordure fine sur fond clair, libellé en capitales au-dessus.
-- **Barre d'onglets mobile** : fixée en bas, moins de 1024 px uniquement. Cinq entrées (Accueil, Catalogue, Sourcing,
+- **Barre d'onglets mobile** : fixée en bas, moins de 1024 px uniquement. Cinq entrées (Accueil, Catalogue, Services,
   Devis, Contact), icône au trait de 1,5 px au-dessus d'un libellé en capitales. Fond uni, filet supérieur 1 px,
   rectangulaire. Onglet actif : filet encre de 2 px en haut et texte encre. Aucune pilule, aucune animation.
 - **Catalogue** : onglets de famille en texte souligné (jamais en pastilles), défilement horizontal sur mobile, collés
@@ -68,7 +68,7 @@ Le rouge ne remplit jamais une surface. Les blocs sombres sont d'un noir chaud u
 
 ## Contenu et formulaires
 
-- Pages : Accueil, Produits, Sourcing, Chantiers, À propos, Contact, Devis. Rien d'autre tant que le contenu réel
+- Pages : Accueil, Catalogue, Services, Accompagnement, Chantiers, À propos, Contact, Devis. Rien d'autre tant que le contenu réel
   n'existe pas.
 - **Formulaires courts** : le devis tient en cinq champs sur une seule page. Pas d'assistants en plusieurs étapes.
 - Les photographies actuelles sont des images d'illustration. À remplacer par les vraies : produits, entrepôts en

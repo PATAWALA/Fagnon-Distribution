@@ -1,8 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
+import { ProductCard } from "@/components/product-card";
 import { Reveal } from "@/components/reveal";
+import { productsOf } from "@/lib/catalogue";
 import { categories } from "@/lib/site";
+
+const selection = categories.flatMap((c) => productsOf(c.slug).slice(0, 2));
 
 const chantiers = [
   { src: "/images/hotel-piscine.jpg", alt: "Hôtel avec piscine", label: "Hôtels et résidences" },
@@ -73,7 +77,24 @@ export default function HomePage() {
         </ul>
       </section>
 
-      {/* Sourcing */}
+      {/* Catalogue */}
+      <section className="wrap mt-28 lg:mt-40">
+        <Reveal>
+          <div className="flex items-end justify-between gap-6 border-b border-ink pb-6">
+            <h2 className="display text-4xl sm:text-5xl">Le catalogue</h2>
+            <Link href="/catalogue" className="link-arrow shrink-0">
+              Tout voir
+            </Link>
+          </div>
+        </Reveal>
+        <ul className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
+          {selection.slice(0, 8).map((p) => (
+            <ProductCard key={p.slug} product={p} />
+          ))}
+        </ul>
+      </section>
+
+      {/* Services */}
       <section className="wrap mt-28 grid gap-12 lg:mt-40 lg:grid-cols-12 lg:items-center lg:gap-20">
         <Reveal className="lg:col-span-6">
           <div className="relative aspect-[4/3]">
@@ -87,14 +108,14 @@ export default function HomePage() {
           </div>
         </Reveal>
         <Reveal delay={0.08} className="lg:col-span-5 lg:col-start-8">
-          <p className="eyebrow">Sourcing</p>
+          <p className="eyebrow">Services</p>
           <h2 className="display mt-5 text-4xl sm:text-5xl">Un agent sur place, en Chine</h2>
           <p className="mt-7 text-base leading-7 text-muted-foreground">
             Vous achetez déjà sur des sites chinois ? Nous vérifions la marchandise avant l'envoi, regroupons vos colis
             et suivons le transport.
           </p>
-          <Link href="/sourcing" className="link-arrow mt-9">
-            Le détail du sourcing
+          <Link href="/services" className="link-arrow mt-9">
+            Les services et formules
           </Link>
         </Reveal>
       </section>

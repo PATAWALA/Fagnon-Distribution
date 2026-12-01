@@ -24,7 +24,7 @@ export function whatsappLink(message?: string, who: "benin" | "chine" = "benin")
 
 export const nav = [
   { href: "/catalogue", label: "Catalogue" },
-  { href: "/sourcing", label: "Sourcing" },
+  { href: "/services", label: "Services" },
   { href: "/realisations", label: "Chantiers" },
   { href: "/a-propos", label: "À propos" },
   { href: "/contact", label: "Contact" },
